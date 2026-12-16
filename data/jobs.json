@@ -6179,16 +6179,6 @@
     "description": null,
     "first_seen": "2026-11-10T19:02:57.432984"
   },
-  "ddf7821acd69667dbf5ae6117b527a2d": {
-    "url": "https://se.linkedin.com/jobs/view/aws-cloud-engineer-at-0to9-bank-of-entrepreneurship-4480832591?position=28&pageNum=0&refId=pBWfgFK%2F5WNJOyZDXicsFA%3D%3D&trackingId=WL8rUz8KT%2FmhXAQTXWTmPw%3D%3D",
-    "full_time": true,
-    "title": "AWS Cloud Engineer",
-    "company_name": "0TO9 | Bank of Entrepreneurship",
-    "location": "Stockholm, Stockholm County, Sweden",
-    "posted_date": "2026-10-17",
-    "description": null,
-    "first_seen": "2026-11-10T19:02:57.432989"
-  },
   "5590d2bb48b66f2a810c38332146b5a0": {
     "url": "https://se.linkedin.com/jobs/view/cloud-engineer-microsoft-azure-at-aderian-4482519490?position=31&pageNum=0&refId=pBWfgFK%2F5WNJOyZDXicsFA%3D%3D&trackingId=F9jF%2FtI5Y3Ug9l%2FCf7DPbA%3D%3D",
     "full_time": true,
@@ -20278,5 +20268,955 @@
     "posted_date": "2026-12-10",
     "description": null,
     "first_seen": "2026-12-15T06:26:51.436462"
+  },
+  "ae45d970fb687b9320c342ef637baa94": {
+    "url": "https://pt.linkedin.com/jobs/view/software-engineer-identity-access-management-all-genders-at-simplesurance-4503234146?position=24&pageNum=0&refId=XgLFcStFHRGMwIekPUpR7Q%3D%3D&trackingId=%2FJ9yDchggY6mj2u5UKrhHg%3D%3D",
+    "full_time": true,
+    "title": "Software Engineer - Identity & Access Management (all genders)",
+    "company_name": "simplesurance",
+    "location": "Lisbon Metropolitan Area",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.076470"
+  },
+  "6198ecfe303884a388bbfa2c598bdb9a": {
+    "url": "https://pt.linkedin.com/jobs/view/azure-platform-engineer-at-slalom-4494916860?position=34&pageNum=0&refId=eKGZFIKSj%2F6YEpl%2BWnk3Lg%3D%3D&trackingId=KczXfvi4OyWtSJTWXACS8g%3D%3D",
+    "full_time": true,
+    "title": "Azure Platform Engineer",
+    "company_name": "Slalom",
+    "location": "Lisbon Metropolitan Area",
+    "posted_date": "2026-11-25",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.085408"
+  },
+  "939d72f11c03c5f559d9e46b700af257": {
+    "url": "https://pt.linkedin.com/jobs/view/cloud-engineer-at-we-are-meta-4503231230?position=45&pageNum=0&refId=eKGZFIKSj%2F6YEpl%2BWnk3Lg%3D%3D&trackingId=oMkxdnXpdL%2BdThP%2FeyDFZQ%3D%3D",
+    "full_time": true,
+    "title": "Cloud Engineer",
+    "company_name": "We Are META",
+    "location": "Porto Metropolitan Area",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.085418"
+  },
+  "70b9cbbff536257b369b7b6f858c0d1b": {
+    "url": "https://pt.linkedin.com/jobs/view/devops-engineer-aws-at-affinity-4500826606?position=59&pageNum=0&refId=7HnKP6D4Cq1rNWChtt1afw%3D%3D&trackingId=iEPFRmYRTVPSzRDRNgKvsQ%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer (AWS)",
+    "company_name": "Affinity",
+    "location": "Porto, Portugal",
+    "posted_date": "2026-12-10",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.094333"
+  },
+  "2f65dd3b84dceaa01766fd5d1f68a471": {
+    "url": "https://pt.linkedin.com/jobs/view/devops-engineer-at-hexa-consulting-4497997536?position=60&pageNum=0&refId=7HnKP6D4Cq1rNWChtt1afw%3D%3D&trackingId=H6iAYqnZ6e2ReS4lbTRV%2FA%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer",
+    "company_name": "Hexa Consulting",
+    "location": "Porto, Portugal",
+    "posted_date": "2026-12-09",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.094336"
+  },
+  "990f59bd33bdef61fc2c92205d539489": {
+    "url": "https://pt.linkedin.com/jobs/view/administrador-de-sistemas-e-cloud-m-f-at-sporting-clube-de-portugal-4495482422?position=55&pageNum=0&refId=sG%2FEodaPySJ6T%2F9gdRFyag%3D%3D&trackingId=InwhbG4LffSOQetpYnAj9A%3D%3D",
+    "full_time": true,
+    "title": "Administrador de Sistemas e Cloud (M/F)",
+    "company_name": "Sporting Clube de Portugal",
+    "location": "Lisbon, Portugal",
+    "posted_date": "2026-12-03",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.103671"
+  },
+  "6ec6d0499823c9861032de9a0d7bbe3a": {
+    "url": "https://pt.linkedin.com/jobs/view/site-reliability-engineer-at-decskill-4501189181?position=53&pageNum=0&refId=L7Y2Lt0Cr%2B6z7TyUUgDpCg%3D%3D&trackingId=cxAdfjEIstZtK9ny4210Hw%3D%3D",
+    "full_time": true,
+    "title": "Site Reliability Engineer",
+    "company_name": "Decskill",
+    "location": "Lisbon Metropolitan Area",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.112223"
+  },
+  "4dadffa48b0e4afdff68ffc4b38830cc": {
+    "url": "https://pt.linkedin.com/jobs/view/site-reliability-engineer-at-adentis-portugal-4477559933?position=59&pageNum=0&refId=L7Y2Lt0Cr%2B6z7TyUUgDpCg%3D%3D&trackingId=K6iQXLXALLoVphS0CbOVjg%3D%3D",
+    "full_time": true,
+    "title": "Site Reliability Engineer",
+    "company_name": "Adentis Portugal",
+    "location": "Portugal",
+    "posted_date": "2026-11-11",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.112227"
+  },
+  "b0773234756561426888589774d7263f": {
+    "url": "https://es.linkedin.com/jobs/view/devops-con-azure-y-aws-at-second-window-4501178922?position=2&pageNum=0&refId=GEJ2KmxoHtU2haeu%2FRjAzA%3D%3D&trackingId=SAAep9kBxCA9T%2BlKBCLBbQ%3D%3D",
+    "full_time": true,
+    "title": "Devops con Azure y AWS",
+    "company_name": "Second Window",
+    "location": "Madrid, Community of Madrid, Spain",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.155049"
+  },
+  "e66dcb19baaf80d3662e9415f98479d8": {
+    "url": "https://es.linkedin.com/jobs/view/cloud-engineer-managed-application-platform-at-swiss-re-4501825018?position=58&pageNum=0&refId=GEJ2KmxoHtU2haeu%2FRjAzA%3D%3D&trackingId=wvcb9oPDtUuUtvZW%2F7Zqgg%3D%3D",
+    "full_time": true,
+    "title": "Cloud Engineer - Managed Application Platform",
+    "company_name": "Swiss Re",
+    "location": "Madrid, Community of Madrid, Spain",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.155117"
+  },
+  "2726c5fb59cfa7299a0391b14baf7657": {
+    "url": "https://es.linkedin.com/jobs/view/devops-engineer-remoto-at-experience-it-solutions-4503238113?position=45&pageNum=0&refId=aLXgFHXBtYgVDCmculmAyw%3D%3D&trackingId=uK%2BMt9N6vhxUZu3GvY01tQ%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer. Remoto",
+    "company_name": "eXperience IT Solutions",
+    "location": "Madrid, Community of Madrid, Spain",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.164113"
+  },
+  "4a22bd42dac0a65725eda07cfaa73cbe": {
+    "url": "https://es.linkedin.com/jobs/view/devops-engineer-at-verisk-4502728602?position=46&pageNum=0&refId=aLXgFHXBtYgVDCmculmAyw%3D%3D&trackingId=2LYdf0clK5Wc10TXuMxInQ%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer",
+    "company_name": "Verisk",
+    "location": "M\u00e1laga, Andalusia, Spain",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.164118"
+  },
+  "f42d67d487e9157ca2b7a5574bee037e": {
+    "url": "https://es.linkedin.com/jobs/view/responsable-de-infraestructura-cloud-open-source-at-adi-atlantic-data-infrastructure-4503039910?position=52&pageNum=0&refId=68yCq3WNBRD6FvFniLFcwA%3D%3D&trackingId=kYYpVdxpWxM0tlGLvBE9Zg%3D%3D",
+    "full_time": true,
+    "title": "Responsable de Infraestructura Cloud Open Source",
+    "company_name": "aDi Atlantic Data Infrastructure",
+    "location": "Gallarta, Basque Country, Spain",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.172955"
+  },
+  "82ae09871a807c3975290144f7dedb49": {
+    "url": "https://es.linkedin.com/jobs/view/site-reliability-engineer-at-perk-4500768666?position=13&pageNum=0&refId=2Otfd4aNg4OgcoWrTjSu6g%3D%3D&trackingId=WDh27pvcbXoPAdYDR8vM7g%3D%3D",
+    "full_time": true,
+    "title": "Site Reliability Engineer",
+    "company_name": "Perk",
+    "location": "Barcelona, Catalonia, Spain",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.181561"
+  },
+  "4e143de428419492c8359b3f312e9ec4": {
+    "url": "https://es.linkedin.com/jobs/view/site-reliability-engineer-at-ispd-global-4476645560?position=57&pageNum=0&refId=2Otfd4aNg4OgcoWrTjSu6g%3D%3D&trackingId=o%2FvxagFUIEXEOoAQY%2Fgsrg%3D%3D",
+    "full_time": true,
+    "title": "Site Reliability Engineer",
+    "company_name": "ISPD Global",
+    "location": "Madrid, Community of Madrid, Spain",
+    "posted_date": "2026-11-25",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.181585"
+  },
+  "359d0822510e8c14553734cf9ec93993": {
+    "url": "https://fr.linkedin.com/jobs/view/architecte-cloud-platform-engineering-devsecops-%E2%80%93-paris-h-f-at-we%2B-4502120271?position=33&pageNum=0&refId=npzwzgCjU9dn9rpTtn7Vww%3D%3D&trackingId=fVWoSdvCFuxWMcLIQSh3cQ%3D%3D",
+    "full_time": true,
+    "title": "Architecte Cloud & Platform Engineering | DevSecOps \u2013 Paris (H/F)",
+    "company_name": "We+",
+    "location": "Paris, \u00cele-de-France, France",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.216877"
+  },
+  "04b8ec09ca4739ecd93343a2609eddb2": {
+    "url": "https://fr.linkedin.com/jobs/view/cloud-devops-engineer-azure-llmops-at-urban-linker-4501485345?position=44&pageNum=0&refId=f%2BubV2jQaSPs0rujkHny6A%3D%3D&trackingId=np0%2F%2B70stf112BZrGPFO4w%3D%3D",
+    "full_time": true,
+    "title": "Cloud Devops Engineer Azure (LLMOps)",
+    "company_name": "URBAN LINKER",
+    "location": "Greater Paris Metropolitan Region",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.226978"
+  },
+  "37079ad1a8c683988ddd9161e897b24c": {
+    "url": "https://fr.linkedin.com/jobs/view/devops-f-h-at-house-of-aby-4501197676?position=6&pageNum=0&refId=caaOPL7baH4vYpRut2Ffcw%3D%3D&trackingId=yUKG2Ed9qsEC%2BOQAm%2BFjSw%3D%3D",
+    "full_time": true,
+    "title": "Devops F/H",
+    "company_name": "HOUSE OF ABY",
+    "location": "Clermont-Ferrand, Auvergne-Rh\u00f4ne-Alpes, France",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.236133"
+  },
+  "15d435ab75f797f5e3321ba370907c2f": {
+    "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-devops-h-f-at-devoteam-4501454739?position=42&pageNum=0&refId=caaOPL7baH4vYpRut2Ffcw%3D%3D&trackingId=bxOckJhIKzTlhjZOzNFacg%3D%3D",
+    "full_time": true,
+    "title": "Ing\u00e9nieur devOps H/F",
+    "company_name": "Devoteam",
+    "location": "Toulouse, Occitanie, France",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.236191"
+  },
+  "10ef6a6c8b817b203de64991321537d0": {
+    "url": "https://fr.linkedin.com/jobs/view/devops-trading-aws-%E2%80%93-poste-en-client-final-hedge-fund-%E2%80%93-cdi-%E2%80%93-paris-%E2%80%93-150-200-k%E2%82%AC-at-mr-search-4457793893?position=48&pageNum=0&refId=caaOPL7baH4vYpRut2Ffcw%3D%3D&trackingId=%2FR8k1wdgiUp2jU2Re%2F3oug%3D%3D",
+    "full_time": true,
+    "title": "DevOps - Trading - AWS \u2013 Poste en client final (Hedge Fund) \u2013 CDI \u2013 Paris \u2013 150/200 K\u20ac",
+    "company_name": "MR SEARCH",
+    "location": "Paris, \u00cele-de-France, France",
+    "posted_date": "2026-12-04",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.236199"
+  },
+  "f9513b617ab3ea4bd73b873cd6243b3c": {
+    "url": "https://fr.linkedin.com/jobs/view/site-reliability-engineer-at-ornikar-4500760065?position=30&pageNum=0&refId=nXta9LL75llLPqomDHSzOg%3D%3D&trackingId=8UZW3CXF4ZXELJCUxvlShw%3D%3D",
+    "full_time": true,
+    "title": "Site Reliability Engineer",
+    "company_name": "Ornikar",
+    "location": "Paris, \u00cele-de-France, France",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.254080"
+  },
+  "b5d0c0338716018eddcc4810efc94133": {
+    "url": "https://pl.linkedin.com/jobs/view/golang-devops-at-persistent-systems-4500394845?position=38&pageNum=0&refId=fZtk21ZjrrRkBvvPzhFa4g%3D%3D&trackingId=94atAmGx5RUdp6VLrAsrIg%3D%3D",
+    "full_time": true,
+    "title": "Golang DevOps",
+    "company_name": "Persistent Systems",
+    "location": "Cracow, Ma\u0142opolskie, Poland",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.290084"
+  },
+  "b53f80afadeca93a8b1236efbd1f2f82": {
+    "url": "https://pl.linkedin.com/jobs/view/devops-engineer-ms-azure-at-jacobs-4503240853?position=59&pageNum=0&refId=fcxTZeBEh7hLWo1gjXgNGQ%3D%3D&trackingId=4fXJ%2B44VexLBLzbrnEznGg%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer (MS Azure)",
+    "company_name": "Jacobs",
+    "location": "Cracow, Ma\u0142opolskie, Poland",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.298970"
+  },
+  "370a7f318e5b980bc45af47452e1b02e": {
+    "url": "https://pl.linkedin.com/jobs/view/cloud-resiliency-architect-german-speaking-at-cognizant-4499842707?position=60&pageNum=0&refId=fcxTZeBEh7hLWo1gjXgNGQ%3D%3D&trackingId=mj0vC42vPitv44G%2FMiC7gg%3D%3D",
+    "full_time": true,
+    "title": "Cloud Resiliency Architect (German Speaking)",
+    "company_name": "Cognizant",
+    "location": "Cracow Metropolitan Area",
+    "posted_date": "2026-12-08",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.298973"
+  },
+  "a3053a4f5fa53eb94492f90253d24e82": {
+    "url": "https://pl.linkedin.com/jobs/view/devops-engineer-red-hat-openshift-with-german-at-atos-4501198186?position=44&pageNum=0&refId=e1T52ddpXrK1rWXAoeoA2w%3D%3D&trackingId=ZDW%2FrAwqo6JYRjeWiQ%2Fv8g%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer - Red Hat OpenShift (with German)",
+    "company_name": "Atos",
+    "location": "Wroc\u0142aw, Dolno\u015bl\u0105skie, Poland",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.308035"
+  },
+  "65e7c340fbf07e7dd39551d337d362e7": {
+    "url": "https://pl.linkedin.com/jobs/view/integration-systems-engineer-devops-engineer-all-genders-at-lufthansa-systems-4498724887?position=59&pageNum=0&refId=e1T52ddpXrK1rWXAoeoA2w%3D%3D&trackingId=%2BlT7cPHVi3fBCsa%2B5hHSYQ%3D%3D",
+    "full_time": true,
+    "title": "Integration Systems Engineer/DevOps Engineer (all genders)",
+    "company_name": "Lufthansa Systems",
+    "location": "Gda\u0144sk, Pomorskie, Poland",
+    "posted_date": "2026-12-10",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.308051"
+  },
+  "4862c184e194a941817448930052970f": {
+    "url": "https://pl.linkedin.com/jobs/view/t-hub-infrastructure-engineer-azure-on-premises-at-t-mobile-polska-4503067516?position=38&pageNum=0&refId=R0orNDnRoZF33zO0eN69Uw%3D%3D&trackingId=ehFGjCyC%2Bohu%2FXC5xNJVjQ%3D%3D",
+    "full_time": true,
+    "title": "T Hub - Infrastructure Engineer (Azure & On-Premises)",
+    "company_name": "T-Mobile Polska",
+    "location": "Poland",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.317318"
+  },
+  "1e7e860572e83064125b5a0ceec19b0b": {
+    "url": "https://pl.linkedin.com/jobs/view/infrastructure-engineer-linux-%2B-vtom-with-french-at-sopra-steria-4494661640?position=56&pageNum=0&refId=R0orNDnRoZF33zO0eN69Uw%3D%3D&trackingId=zZLpzUovqooVwJYijiCeRw%3D%3D",
+    "full_time": true,
+    "title": "Infrastructure Engineer (Linux + VTOM) with French",
+    "company_name": "Sopra Steria",
+    "location": "Katowice, \u015al\u0105skie, Poland",
+    "posted_date": "2026-12-03",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.317337"
+  },
+  "d6d465fab842cb91cc63eaabe05c4303": {
+    "url": "https://pl.linkedin.com/jobs/view/platform-engineer-site-reliability-engineer-quantitative-trading-firm-warsaw-hybrid-at-hunter-bond-4500313555?position=56&pageNum=0&refId=5Y4ogXvxRf92dhx2qTWayA%3D%3D&trackingId=7%2B%2BbXJ1vzQGSQZEr4bNdww%3D%3D",
+    "full_time": true,
+    "title": "Platform Engineer / Site Reliability Engineer | Quantitative Trading Firm | Warsaw (Hybrid)",
+    "company_name": "Hunter Bond",
+    "location": "Warsaw, Mazowieckie, Poland",
+    "posted_date": "2026-12-14",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.326732"
+  },
+  "002fb43792e1f60afa7a85251f199271": {
+    "url": "https://ro.linkedin.com/jobs/view/intern-software-engineer-%E2%80%93-embedded-benchmarking-thermal-characterization-at-nxp-semiconductors-4502126763?position=48&pageNum=0&refId=2XvCSDCF5nP2WB%2BFG3EtIg%3D%3D&trackingId=nfMafYCkCLZzOQ%2BId9c%2FZQ%3D%3D",
+    "full_time": false,
+    "title": "Intern Software Engineer \u2013 Embedded Benchmarking & Thermal Characterization",
+    "company_name": "NXP Semiconductors",
+    "location": "Bucharest, Bucharest, Romania",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.335849"
+  },
+  "c5a406d44fcaa4534f714aee379b0122": {
+    "url": "https://ro.linkedin.com/jobs/view/medior-cloud-engineer-platform-engineering-infrastructure-at-unicredit-4488321602?position=5&pageNum=0&refId=dZ5OpDcy3rBH6bsEUJpxxA%3D%3D&trackingId=r8cReyf9IecpUxZrOT4Esg%3D%3D",
+    "full_time": true,
+    "title": "Medior Cloud Engineer_Platform Engineering & Infrastructure",
+    "company_name": "UniCredit",
+    "location": "Bucharest Metropolitan Area",
+    "posted_date": "2026-12-10",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.373500"
+  },
+  "053324734e3852f4bcb78479292944fe": {
+    "url": "https://ro.linkedin.com/jobs/view/cloud-platform-engineer-at-generix-4502632366?position=54&pageNum=0&refId=dZ5OpDcy3rBH6bsEUJpxxA%3D%3D&trackingId=XzXNqaOGR8gAaQOFjv6v2g%3D%3D",
+    "full_time": true,
+    "title": "Cloud Platform Engineer",
+    "company_name": "Generix",
+    "location": "Cluj-Napoca, Cluj, Romania",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.373540"
+  },
+  "8ca71140ccdc7e64fff7d881ac981a9d": {
+    "url": "https://ro.linkedin.com/jobs/view/cloud-devops-engineer-at-tchibo-romania-4479275602?position=16&pageNum=0&refId=VfZrvc%2FqIY8DfYY5uC3oGA%3D%3D&trackingId=xyiPpP6eFaaOrCi8xkPUUw%3D%3D",
+    "full_time": true,
+    "title": "Cloud DevOps Engineer",
+    "company_name": "Tchibo Romania",
+    "location": "Bucharest Metropolitan Area",
+    "posted_date": "2026-12-10",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.383579"
+  },
+  "9399db18dbf1205c4278bafb4bd5320e": {
+    "url": "https://ro.linkedin.com/jobs/view/devops-engineer-with-gcp-at-bmw-techworks-romania-4502152516?position=30&pageNum=0&refId=VfZrvc%2FqIY8DfYY5uC3oGA%3D%3D&trackingId=Ano36wB1WarWaNUxoXeZWQ%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer with GCP",
+    "company_name": "BMW TechWorks Romania",
+    "location": "Bucharest, Bucharest, Romania",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.383610"
+  },
+  "3837e2493398aa63a236eb0b32c2364d": {
+    "url": "https://ro.linkedin.com/jobs/view/medior-infrastructure-engineer-linux-engineer-at-unicredit-4488316663?position=34&pageNum=0&refId=Av44K5a6ppa0R2ZiWzM5zA%3D%3D&trackingId=GjP7ajtmot8gxYJ7CI4eMQ%3D%3D",
+    "full_time": true,
+    "title": "Medior Infrastructure Engineer_Linux Engineer",
+    "company_name": "UniCredit",
+    "location": "Bucharest Metropolitan Area",
+    "posted_date": "2026-12-10",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.393626"
+  },
+  "2277a8384d5e236dd0bfc795d97ece92": {
+    "url": "https://ro.linkedin.com/jobs/view/kubernetes-openshift-infrastructure-engineer-cluj-bucuresti-at-banca-transilvania-4489948952?position=44&pageNum=0&refId=Av44K5a6ppa0R2ZiWzM5zA%3D%3D&trackingId=GxRaqxtl2qQeFuJ3hjk1hw%3D%3D",
+    "full_time": true,
+    "title": "Kubernetes / OpenShift Infrastructure Engineer (Cluj/Bucuresti)",
+    "company_name": "Banca Transilvania",
+    "location": "Cluj-Napoca, Cluj, Romania",
+    "posted_date": "2026-12-08",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.393638"
+  },
+  "63d0e4f71444f2855918214d426dfb5a": {
+    "url": "https://ro.linkedin.com/jobs/view/systems-engineer-%E2%80%93-power-operating-system-centre-m-f-d-with-german-at-oediv-oetker-daten-und-informationsverarbeitung-kg-4501833551?position=55&pageNum=0&refId=Av44K5a6ppa0R2ZiWzM5zA%3D%3D&trackingId=NLKYE0vV1qUhmbWFziAO%2Bw%3D%3D",
+    "full_time": true,
+    "title": "Systems Engineer \u2013 Power & Operating System Centre (m/f/d) - with German",
+    "company_name": "OEDIV Oetker Daten- und Informationsverarbeitung KG",
+    "location": "Timisoara Metropolitan Area",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.393646"
+  },
+  "9615fed8d43c34a739861d76e9f13259": {
+    "url": "https://ro.linkedin.com/jobs/view/devops-engineer-%E2%80%93-google-cloud-m-f-d-at-m%C3%BCller-holding-gmbh-co-kg-4496479104?position=56&pageNum=0&refId=Zv%2BgJ8eUtLXD4ayKZrqDcQ%3D%3D&trackingId=86BQ4QndbRg16FHlqydtvA%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer \u2013 Google Cloud (m/f/d)",
+    "company_name": "M\u00fcller Holding GmbH & Co. KG",
+    "location": "Bucharest, Romania",
+    "posted_date": "2026-12-07",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.402894"
+  },
+  "93e87af5a1ba2716c0e50b84a301d71d": {
+    "url": "https://ro.linkedin.com/jobs/view/cloudops-engineer-at-integress-inc-4499385768?position=59&pageNum=0&refId=Zv%2BgJ8eUtLXD4ayKZrqDcQ%3D%3D&trackingId=1egAQQX280GOHIZkTICVcg%3D%3D",
+    "full_time": true,
+    "title": "CloudOps Engineer",
+    "company_name": "Integress, Inc.",
+    "location": "Bucharest, Romania",
+    "posted_date": "2026-12-09",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.402906"
+  },
+  "f11852009d9a42085e4b95da53caea68": {
+    "url": "https://ch.linkedin.com/jobs/view/ing%C3%A9nieur-cloud-et-plateformes-hybrides-at-swiss-federal-statistical-office-fso-4501801892?position=14&pageNum=0&refId=UzeaTzhbcnuVpYQ4aKjCtA%3D%3D&trackingId=5C8xzQOFG7zPpoKJMuyWhg%3D%3D",
+    "full_time": true,
+    "title": "Ing\u00e9nieur cloud et plateformes hybrides",
+    "company_name": "Swiss Federal Statistical Office FSO",
+    "location": "Neuch\u00e2tel, Neuch\u00e2tel, Switzerland",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.449025"
+  },
+  "1373bb6f83571f2b4ef133377f0da11c": {
+    "url": "https://ch.linkedin.com/jobs/view/ingegnere-a-specializzato-a-in-cloud-e-piattaforme-ibride-at-swiss-federal-statistical-office-fso-4501821114?position=16&pageNum=0&refId=UzeaTzhbcnuVpYQ4aKjCtA%3D%3D&trackingId=1e%2BXLQp6Aai03kv9NfESJg%3D%3D",
+    "full_time": true,
+    "title": "Ingegnere/a specializzato/a in cloud e piattaforme ibride",
+    "company_name": "Swiss Federal Statistical Office FSO",
+    "location": "Neuch\u00e2tel, Neuch\u00e2tel, Switzerland",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.449030"
+  },
+  "114558b3f5dea5a4f5eb784143cacb94": {
+    "url": "https://ch.linkedin.com/jobs/view/microsoft-cloud-solutions-engineer-m-w-d-at-rocken%C2%AE-4502136120?position=18&pageNum=0&refId=UzeaTzhbcnuVpYQ4aKjCtA%3D%3D&trackingId=E9FXnOuzG9WhFI%2BWEPxq3A%3D%3D",
+    "full_time": true,
+    "title": "Microsoft Cloud Solutions Engineer (m/w/d)",
+    "company_name": "Rocken\u00ae",
+    "location": "Birmensdorf (ZH), Zurich, Switzerland",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.449035"
+  },
+  "53558d921b348929f33a4253a406b7ec": {
+    "url": "https://ch.linkedin.com/jobs/view/cloud-engineer-microsoft-azure-at-avacone-switzerland-4501458904?position=31&pageNum=0&refId=UzeaTzhbcnuVpYQ4aKjCtA%3D%3D&trackingId=MNGrXJbYWW1MY5hFLAxldA%3D%3D",
+    "full_time": true,
+    "title": "Cloud Engineer - Microsoft Azure",
+    "company_name": "avacone Switzerland",
+    "location": "Basel, Basel, Switzerland",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.449043"
+  },
+  "2df8b043ae6454c3f889a10d8525f7e8": {
+    "url": "https://ch.linkedin.com/jobs/view/devops-engineer-m-w-80-100%25-at-yellowshark%C2%AE-ag-4501159358?position=6&pageNum=0&refId=I16oLngGF%2FBZuwNLKl1jQA%3D%3D&trackingId=AkPivgLLuLVq83mC3i%2BeJw%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer (m/w, 80-100%)",
+    "company_name": "yellowshark\u00ae AG",
+    "location": "Hochdorf, Lucerne, Switzerland",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.458267"
+  },
+  "e62535ecdf6d5485886b0dfb7b6aa884": {
+    "url": "https://ch.linkedin.com/jobs/view/hybrid-infrastructure-engineer-azure-vmware-und-cisco-100-%25-m-w-d-at-rocken%C2%AE-4501274145?position=8&pageNum=0&refId=QKgNxodIRdFyMzUGXSXa3g%3D%3D&trackingId=%2FMzAsVftAZ%2Byqeqzf6Mjcw%3D%3D",
+    "full_time": true,
+    "title": "Hybrid Infrastructure Engineer | Azure, VMware und Cisco (100 %) (m/w/d)",
+    "company_name": "Rocken\u00ae",
+    "location": "Basel-Country, Switzerland",
+    "posted_date": "2026-12-14",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.467368"
+  },
+  "8f8b8d35105fb0e1f2350ad5ac9169ae": {
+    "url": "https://ch.linkedin.com/jobs/view/ict-cloud-infrastructure-engineer-m-w-d-at-rocken%C2%AE-4501810853?position=16&pageNum=0&refId=QKgNxodIRdFyMzUGXSXa3g%3D%3D&trackingId=NEXM%2BocPxJyKClVgtYXQEg%3D%3D",
+    "full_time": true,
+    "title": "ICT Cloud & Infrastructure Engineer (m/w/d)",
+    "company_name": "Rocken\u00ae",
+    "location": "Zurich, Zurich, Switzerland",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.467385"
+  },
+  "7749fe9b6d4235ab1172545f9b200f0d": {
+    "url": "https://ch.linkedin.com/jobs/view/software-engineer-iii-site-reliability-engineering-at-google-4502158624?position=3&pageNum=0&refId=Qenv62Xb3vDiWFXzxbgThw%3D%3D&trackingId=qei4aaubqQr91FgW9QKmJg%3D%3D",
+    "full_time": true,
+    "title": "Software Engineer III, Site Reliability Engineering",
+    "company_name": "Google",
+    "location": "Zurich, Zurich, Switzerland",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.476328"
+  },
+  "74307a8a4c99ddacf50ac7be79d7d2d1": {
+    "url": "https://ch.linkedin.com/jobs/view/site-reliability-engineer-oracle-f-m-d-with-experience-in-oracle-rdbms-%E2%80%93-11g-19c-transparent-data-encryption-tde-%2B-okv-at-luxoft-4501371166?position=60&pageNum=0&refId=Qenv62Xb3vDiWFXzxbgThw%3D%3D&trackingId=T9vXBt3d7UGBpq801pSkIw%3D%3D",
+    "full_time": true,
+    "title": "Site Reliability Engineer - Oracle (f/m/d) - with experience in Oracle RDBMS \u2013 11g, 19c, Transparent Data Encryption (TDE) + OKV",
+    "company_name": "Luxoft",
+    "location": "Bellinzona, Ticino, Switzerland",
+    "posted_date": "2026-12-11",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.476377"
+  },
+  "746586228d7cfb7a62fb1319a3bfeff0": {
+    "url": "https://at.linkedin.com/jobs/view/devops-platform-engineer-w-m-d-at-austrian-federal-computing-centre-4501828928?position=41&pageNum=0&refId=XNmP7fPAvhhxQp6g4K%2Bh5w%3D%3D&trackingId=jhxPUPGpZkewmlo8LA2NEw%3D%3D",
+    "full_time": true,
+    "title": "DevOps Platform Engineer (w/m/d)",
+    "company_name": "Austrian Federal Computing Centre",
+    "location": "Vienna, Vienna, Austria",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.512339"
+  },
+  "df00b6b1bdcf352c75ed95c6376c730f": {
+    "url": "https://at.linkedin.com/jobs/view/devops-engineer-at-phactum-softwareentwicklung-gmbh-4501172309?position=19&pageNum=0&refId=JvOLCABuYUsNr6lZkR%2Blhg%3D%3D&trackingId=8%2B9LpU49sW1zIiw1nMcSeA%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer",
+    "company_name": "PHACTUM Softwareentwicklung GmbH",
+    "location": "Vienna, Vienna, Austria",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.521197"
+  },
+  "fb0ab39e94160aa9fdd6c4ab549c199e": {
+    "url": "https://at.linkedin.com/jobs/view/softwareentwickler-spezialist-f%C3%BCr-betrieb-und-sicherheit-einer-cloud-plattform-azure-at-workheld-4500703195?position=35&pageNum=0&refId=JvOLCABuYUsNr6lZkR%2Blhg%3D%3D&trackingId=M8wB8Qld39YTVNr2hXwT7A%3D%3D",
+    "full_time": true,
+    "title": "Softwareentwickler/ Spezialist f\u00fcr Betrieb und Sicherheit einer Cloud Plattform (Azure)",
+    "company_name": "Workheld",
+    "location": "Vienna, Vienna, Austria",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.521212"
+  },
+  "55743ebd525dfabdf58bce2d62ae4d95": {
+    "url": "https://at.linkedin.com/jobs/view/devops-ingenieur-at-m-i-t-e-solutions-gmbh-4502612996?position=5&pageNum=0&refId=lA02mM1TD0Q4NBGqwVyVgw%3D%3D&trackingId=oMlX5ft%2BINDF8NJ7y0kYOw%3D%3D",
+    "full_time": true,
+    "title": "DevOps-Ingenieur",
+    "company_name": "M.I.T e-Solutions GmbH",
+    "location": "Graz, Styria, Austria",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.530178"
+  },
+  "50d5eaf099ef10602ec2c63cc677f2eb": {
+    "url": "https://at.linkedin.com/jobs/view/site-reliability-engineer-w-m-d-at-austrian-federal-computing-centre-4501847259?position=2&pageNum=0&refId=mEFOgcKmfQjorNUTzWmVZg%3D%3D&trackingId=0xtpEXifIXGQlaMzVofwTQ%3D%3D",
+    "full_time": true,
+    "title": "Site Reliability Engineer (w/m/d)",
+    "company_name": "Austrian Federal Computing Centre",
+    "location": "Vienna, Vienna, Austria",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.539216"
+  },
+  "10f5fd75aa1725544fd48b89d3cf8dbe": {
+    "url": "https://at.linkedin.com/jobs/view/site-reliability-engineer-m-w-d-at-communardo-4501181761?position=6&pageNum=0&refId=u6yt2OsA%2FzfaepTtcJPwIw%3D%3D&trackingId=3G6WU2fOW%2BZyeM9YzfubbA%3D%3D",
+    "full_time": true,
+    "title": "Site Reliability Engineer (m/w/d)",
+    "company_name": "Communardo",
+    "location": "Vienna, Vienna, Austria",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.548054"
+  },
+  "5ee60a157b4177671b0859b331f955f2": {
+    "url": "https://lu.linkedin.com/jobs/view/junior-software-devops-developer-at-mixvoip-4502128888?position=31&pageNum=0&refId=nLs5xkrb7hWB2CoDpE4J2w%3D%3D&trackingId=Z6eWHX9wGDTxv4fQ3tGaVw%3D%3D",
+    "full_time": true,
+    "title": "Junior Software & DevOps Developer",
+    "company_name": "MIXVOIP",
+    "location": "Steinsel, Luxembourg, Luxembourg",
+    "posted_date": "2026-11-30",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.587672"
+  },
+  "474d9c8f1b6302e59b38cc137eae8b45": {
+    "url": "https://lu.linkedin.com/jobs/view/ing%C3%A9nieur-cloud-public-h-f-at-rcarr%C3%A9-rcube-4500423058?position=4&pageNum=0&refId=RN6Dne5B6drUOJKll57Sdg%3D%3D&trackingId=z6UahZzdObIrAiGsxb9rEg%3D%3D",
+    "full_time": true,
+    "title": "Ing\u00e9nieur Cloud Public h/f",
+    "company_name": "Rcarr\u00e9-Rcube",
+    "location": "Kirchberg, Luxembourg, Luxembourg",
+    "posted_date": "2026-12-09",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.598144"
+  },
+  "d6a8435b9dc97270ebd6fc2ec6a383c9": {
+    "url": "https://lu.linkedin.com/jobs/view/data-platform-engineer-m-f-n-at-enovos-luxembourg-4499747718?position=32&pageNum=0&refId=RN6Dne5B6drUOJKll57Sdg%3D%3D&trackingId=scjnWYxvyl7dhFgbCtN7HA%3D%3D",
+    "full_time": true,
+    "title": "Data Platform Engineer (m/f/n)",
+    "company_name": "Enovos Luxembourg",
+    "location": "Esch-sur-Alzette, Luxembourg, Luxembourg",
+    "posted_date": "2026-12-10",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.598186"
+  },
+  "19b5f0428c88593aaf6bef8419dd8de4": {
+    "url": "https://lu.linkedin.com/jobs/view/devops-engineer-en-fr-at-luxhub-4497332489?position=48&pageNum=0&refId=RN6Dne5B6drUOJKll57Sdg%3D%3D&trackingId=w9R8fWum%2FII8ikfoP4JXkg%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer (EN & FR)",
+    "company_name": "LUXHUB",
+    "location": "Strassen, Luxembourg, Luxembourg",
+    "posted_date": "2026-12-03",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.598194"
+  },
+  "52696c202b17f295b8661a094af89412": {
+    "url": "https://lu.linkedin.com/jobs/view/devops-engineer-at-banque-de-luxembourg-4492050034?position=4&pageNum=0&refId=k4UHWASj4GfcoPv9LNH8EA%3D%3D&trackingId=ffs1m7%2FK1P0dl%2FqJOMKKjA%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer",
+    "company_name": "Banque de Luxembourg",
+    "location": "Luxembourg, Luxembourg, Luxembourg",
+    "posted_date": "2026-11-18",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.608180"
+  },
+  "f59dd7f90831714356ae60f0e5580915": {
+    "url": "https://lu.linkedin.com/jobs/view/systems-and-devops-engineer-at-amphinicy-technologies-4502785619?position=18&pageNum=0&refId=k4UHWASj4GfcoPv9LNH8EA%3D%3D&trackingId=BFY%2FIUBxHM8NMuSVl62oqA%3D%3D",
+    "full_time": true,
+    "title": "Systems and DevOps Engineer",
+    "company_name": "Amphinicy Technologies",
+    "location": "Luxembourg",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.608209"
+  },
+  "6aedec789503bc9beb5fc9a324b59cac": {
+    "url": "https://fr.linkedin.com/jobs/view/data-platform-engineer-h-f-at-mmv-4501164230?position=30&pageNum=0&refId=tTA8LrF%2Fz3AZ0Zd%2FNTCECA%3D%3D&trackingId=bTpsGwLBPFcMUeoffs1K8g%3D%3D",
+    "full_time": true,
+    "title": "DATA PLATFORM ENGINEER H/F",
+    "company_name": "MMV",
+    "location": "Saint-Laurent-du-Var, Provence-Alpes-C\u00f4te d'Azur, France",
+    "posted_date": "2026-12-14",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.666021"
+  },
+  "777b0a7870e80231ce254576258a200c": {
+    "url": "https://fi.linkedin.com/jobs/view/software-engineering-summer-internship-2027-helsinki-at-wolt-4502172116?position=1&pageNum=0&refId=%2BNXz5od3FkX4SMUc8xYiLg%3D%3D&trackingId=6TLztnJtV5XsNoGWzLsIPg%3D%3D",
+    "full_time": false,
+    "title": "Software Engineering Summer Internship 2027 (Helsinki)",
+    "company_name": "Wolt",
+    "location": "Helsinki, Uusimaa, Finland",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.713703"
+  },
+  "796851a32bed487e9e21e7da438cf006": {
+    "url": "https://fi.linkedin.com/jobs/view/software-developer-helsinki-tampere-turku-at-elisa-4497532095?position=54&pageNum=0&refId=3swk2lDztBJ200REJegFrQ%3D%3D&trackingId=HC4R%2FXz%2FAMJJBqvraSr3iA%3D%3D",
+    "full_time": true,
+    "title": "Software Developer (Helsinki, Tampere, Turku)",
+    "company_name": "Elisa",
+    "location": "Helsinki Metropolitan Area",
+    "posted_date": "2026-12-04",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.745734"
+  },
+  "152448ff038349201ea79351526225c4": {
+    "url": "https://fi.linkedin.com/jobs/view/cloud-engineer-aws-azure-at-solita-4490448695?position=4&pageNum=0&refId=3cA%2F4%2F31AOPMyQdvJqeVRg%3D%3D&trackingId=Dlb%2FxwENCOaqi8F6X73FIQ%3D%3D",
+    "full_time": true,
+    "title": "Cloud Engineer (AWS/Azure)",
+    "company_name": "Solita",
+    "location": "Finland",
+    "posted_date": "2026-11-17",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.756477"
+  },
+  "6d92bd431ad08893ec872f255adcab31": {
+    "url": "https://fi.linkedin.com/jobs/view/load-balancer-cloud-engineer-at-nordea-4503210601?position=18&pageNum=0&refId=iTmGG89jAcHfBQXZc%2FDePw%3D%3D&trackingId=G56sI5M%2FvgU1%2FzXQ89VAHQ%3D%3D",
+    "full_time": true,
+    "title": "Load Balancer Cloud Engineer",
+    "company_name": "Nordea",
+    "location": "Helsinki, Uusimaa, Finland",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.777675"
+  },
+  "92a9cd425193dc165d6a1cfac5890dd7": {
+    "url": "https://se.linkedin.com/jobs/view/platform-engineer-application-platform-at-saab-4502757678?position=40&pageNum=0&refId=6WIOsPpBxJZExq9cpJ6lYA%3D%3D&trackingId=R63jHP1MjYj%2FLWGC6NYxCw%3D%3D",
+    "full_time": true,
+    "title": "Platform Engineer - Application Platform",
+    "company_name": "Saab",
+    "location": "Link\u00f6ping, \u00d6sterg\u00f6tland County, Sweden",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.826851"
+  },
+  "3ce396b31b3ced6abc3779282b99db55": {
+    "url": "https://se.linkedin.com/jobs/view/platform-engineer-at-stilta-4503224494?position=53&pageNum=0&refId=6WIOsPpBxJZExq9cpJ6lYA%3D%3D&trackingId=ZlFvs6q8aH55dOoEpKCkjA%3D%3D",
+    "full_time": true,
+    "title": "Platform Engineer",
+    "company_name": "Stilta",
+    "location": "Stockholm, Stockholm County, Sweden",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.826856"
+  },
+  "de572c2ec2561025243345a20e31232f": {
+    "url": "https://se.linkedin.com/jobs/view/cloud-engineer-till-kleer-at-kleer-4502162290?position=57&pageNum=0&refId=lTXXwusXqCOduS8WxHqmDg%3D%3D&trackingId=9GXqiaVj11XHvT3wgr7VHw%3D%3D",
+    "full_time": true,
+    "title": "Cloud Engineer till Kleer",
+    "company_name": "Kleer",
+    "location": "Stockholm, Stockholm County, Sweden",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.836602"
+  },
+  "f2019e57c9a82f9423d2f49d13e24e38": {
+    "url": "https://se.linkedin.com/jobs/view/cloud-engineer-at-nordnet-bank-ab-4500182338?position=60&pageNum=0&refId=lTXXwusXqCOduS8WxHqmDg%3D%3D&trackingId=l1Cm9ApAOBon1DYSxwuoyQ%3D%3D",
+    "full_time": true,
+    "title": "Cloud Engineer",
+    "company_name": "Nordnet Bank AB",
+    "location": "Stockholm, Stockholm County, Sweden",
+    "posted_date": "2026-12-11",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.836611"
+  },
+  "4f0b79e128e2f399ceb4a8132ecac6a9": {
+    "url": "https://se.linkedin.com/jobs/view/devops-engineer-kubernetes-platform-at-saab-4502767390?position=1&pageNum=0&refId=u%2FZrtua9aKH65FsRJzSzNw%3D%3D&trackingId=GraaN59QyIY4tPBImWRreA%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer - Kubernetes Platform",
+    "company_name": "Saab",
+    "location": "Solna, Stockholm County, Sweden",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.846355"
+  },
+  "81eead67fab7e4d7401438438366fe24": {
+    "url": "https://se.linkedin.com/jobs/view/kubernetes-devops-at-cgi-4502704656?position=42&pageNum=0&refId=u%2FZrtua9aKH65FsRJzSzNw%3D%3D&trackingId=%2Bx%2FVroMNaiW7ApwocErPfQ%3D%3D",
+    "full_time": true,
+    "title": "Kubernetes/DevOps",
+    "company_name": "CGI",
+    "location": "Stockholm, Stockholm County, Sweden",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.846417"
+  },
+  "4ee348872e95cb5479ed3aafabbceac7": {
+    "url": "https://se.linkedin.com/jobs/view/systemspecialist-n%C3%A4tverk-med-fokus-p%C3%A5-v%C3%A4gtrafiksystem-at-trafikverket-4503233954?position=41&pageNum=0&refId=a3SOJfstwbCOGley8u3uVQ%3D%3D&trackingId=Lwc8XW5ph0YSURDvOQfGsw%3D%3D",
+    "full_time": true,
+    "title": "Systemspecialist n\u00e4tverk med fokus p\u00e5 v\u00e4gtrafiksystem",
+    "company_name": "Trafikverket",
+    "location": "Gothenburg, V\u00e4stra G\u00f6taland County, Sweden",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.856545"
+  },
+  "d8f64c4c380b9a0054b6ddb34aa203a0": {
+    "url": "https://se.linkedin.com/jobs/view/platform-engineer-engineering-enablement-at-swish-4502681979?position=37&pageNum=0&refId=EWVpfPEcTSwLAswN2arSXA%3D%3D&trackingId=c98UVsWg30d%2FdmPWNue8ng%3D%3D",
+    "full_time": true,
+    "title": "Platform Engineer - Engineering Enablement",
+    "company_name": "Swish",
+    "location": "Stockholm, Stockholm County, Sweden",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.866687"
+  },
+  "196b1b2467961f4347e941767e240499": {
+    "url": "https://se.linkedin.com/jobs/view/devops-developer-at-novacura-solutions-and-services-for-erp-systems-4503085627?position=44&pageNum=0&refId=EWVpfPEcTSwLAswN2arSXA%3D%3D&trackingId=r%2FqhxoqwnbuEz%2FTbtMkDbA%3D%3D",
+    "full_time": true,
+    "title": "DevOps Developer",
+    "company_name": "Novacura - Solutions and Services for ERP Systems",
+    "location": "V\u00e4stra G\u00f6taland County, Sweden",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.866703"
+  },
+  "e77735b0d376fe43ab8aecf122d0a740": {
+    "url": "https://no.linkedin.com/jobs/view/vil-du-v%C3%A6re-med-og-bygge-fremtidens-hybrid-cloud-l%C3%B8sninger%3F-at-atea-norge-as-4488535332?position=38&pageNum=0&refId=aOrJRMt5d8NdKxJ3QDlraA%3D%3D&trackingId=OuQDSLqmhpUTeKdzdHWJiw%3D%3D",
+    "full_time": true,
+    "title": "Vil du v\u00e6re med og bygge fremtidens Hybrid Cloud-l\u00f8sninger?",
+    "company_name": "Atea Norge AS",
+    "location": "Trondheim Region",
+    "posted_date": "2026-12-04",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.914207"
+  },
+  "0d4fcc1ec2e4972920812a20e546017c": {
+    "url": "https://no.linkedin.com/jobs/view/devops-engineer-at-vitec-megler-as-4502708412?position=54&pageNum=0&refId=aOrJRMt5d8NdKxJ3QDlraA%3D%3D&trackingId=b3HN4j%2F1I%2F%2Fm4i58%2Fu%2FAyA%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer",
+    "company_name": "Vitec Megler AS",
+    "location": "Oslo, Norway",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:06.914220"
+  },
+  "f263d0ef106183641906a8d4c1c64e33": {
+    "url": "https://be.linkedin.com/jobs/view/software-development-intern-at-nathwave-nexgen-llp-4500772428?position=41&pageNum=0&refId=7MDsOJTfcwVUZ8usDrYxiQ%3D%3D&trackingId=ADwXg1ggZuTR747TbdZpgQ%3D%3D",
+    "full_time": false,
+    "title": "Software Development Intern",
+    "company_name": "Nathwave Nexgen LLP.",
+    "location": "Rumes, Walloon Region, Belgium",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.085079"
+  },
+  "5e3a802882312a1d86fde48c2625cf5f": {
+    "url": "https://be.linkedin.com/jobs/view/cloud-engineer-at-aviobook-4501942649?position=12&pageNum=0&refId=tmZlUvIBwGP9IyeSwFH5vw%3D%3D&trackingId=a%2B8x3PatykheI%2F11oVMW0g%3D%3D",
+    "full_time": true,
+    "title": "Cloud Engineer",
+    "company_name": "AvioBook",
+    "location": "Hasselt, Flemish Region, Belgium",
+    "posted_date": "2026-12-14",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.123401"
+  },
+  "138397cca49769df450fe8cb71e825d3": {
+    "url": "https://be.linkedin.com/jobs/view/azure-cloud-engineer-at-lga-it-4502110309?position=18&pageNum=0&refId=tmZlUvIBwGP9IyeSwFH5vw%3D%3D&trackingId=qZe1plXyE8mHGvLk%2F9rgNQ%3D%3D",
+    "full_time": true,
+    "title": "Azure Cloud Engineer",
+    "company_name": "LGA IT",
+    "location": "Geel, Flemish Region, Belgium",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.123418"
+  },
+  "1fdda23e92efa033cf42b3ce81c4f35e": {
+    "url": "https://be.linkedin.com/jobs/view/cloud-engineer-at-neev-4503048805?position=30&pageNum=0&refId=tmZlUvIBwGP9IyeSwFH5vw%3D%3D&trackingId=48xPD5fbnVxC8ZqaV0%2BEYg%3D%3D",
+    "full_time": true,
+    "title": "Cloud Engineer",
+    "company_name": "Neev",
+    "location": "Brussels, Brussels Region, Belgium",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.123430"
+  },
+  "f611b35ae22eee5a110f3afb5c613fe8": {
+    "url": "https://be.linkedin.com/jobs/view/cloud-engineer-at-leadout-4500738605?position=31&pageNum=0&refId=tmZlUvIBwGP9IyeSwFH5vw%3D%3D&trackingId=pKpOJHl4bruv2RBW4aO%2Bew%3D%3D",
+    "full_time": true,
+    "title": "Cloud Engineer",
+    "company_name": "Leadout",
+    "location": "Antwerp, Flemish Region, Belgium",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.123433"
+  },
+  "cf940b5b5712319c3ce5fb9d80a2e35a": {
+    "url": "https://be.linkedin.com/jobs/view/platform-engineer-at-n-side-4491159233?position=41&pageNum=0&refId=tmZlUvIBwGP9IyeSwFH5vw%3D%3D&trackingId=gRvUUBRRhgQvC%2Bl9RhDHVA%3D%3D",
+    "full_time": true,
+    "title": "Platform Engineer",
+    "company_name": "N-SIDE",
+    "location": "Brussels Metropolitan Area",
+    "posted_date": "2026-12-08",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.123446"
+  },
+  "8604aae73f45b4dca8acd53362d33f81": {
+    "url": "https://be.linkedin.com/jobs/view/waregem-azure-cloud-engineer-at-tergos-4502154584?position=52&pageNum=0&refId=tmZlUvIBwGP9IyeSwFH5vw%3D%3D&trackingId=E9UO%2F1svbybIphmuEJ9jRA%3D%3D",
+    "full_time": true,
+    "title": "Waregem - Azure Cloud Engineer",
+    "company_name": "Tergos",
+    "location": "Waregem, Flemish Region, Belgium",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.123465"
+  },
+  "a54ecd0ced28703bacc4caf93d96225a": {
+    "url": "https://be.linkedin.com/jobs/view/devops-ci-cd-engineer-at-seidor-4501184678?position=3&pageNum=0&refId=H7vsex%2FDbmLLoL83trPTXw%3D%3D&trackingId=qEizOB2l0OIwDaxY8TMLsA%3D%3D",
+    "full_time": true,
+    "title": "DevOps / CI/CD Engineer",
+    "company_name": "SEIDOR",
+    "location": "Brussels Metropolitan Area",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.133687"
+  },
+  "2ba5d09a60ae05d78e887b9716388802": {
+    "url": "https://nl.linkedin.com/jobs/view/cloud-software-engineer-%E2%80%93-managed-kubernetes-at-leaseweb-4470298522?position=52&pageNum=0&refId=MMZoneia7vmFFyVN0H2iZQ%3D%3D&trackingId=%2Fqy9pOS3H3PR7pCHFJJS1Q%3D%3D",
+    "full_time": true,
+    "title": "Cloud Software Engineer \u2013 Managed Kubernetes",
+    "company_name": "Leaseweb",
+    "location": "Amsterdam Area",
+    "posted_date": "2026-12-03",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.194712"
+  },
+  "d6f8942a90862c64639491e4b1b4b3a5": {
+    "url": "https://nl.linkedin.com/jobs/view/platform-engineer-at-id-ware-4501159167?position=42&pageNum=0&refId=oFo3E32WNxzPmqMAVFQALQ%3D%3D&trackingId=EQ7qTuQJgaHUPG%2FUMT%2Fuag%3D%3D",
+    "full_time": true,
+    "title": "Platform Engineer",
+    "company_name": "ID-ware",
+    "location": "The Hague, South Holland, Netherlands",
+    "posted_date": "2026-12-16",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.204879"
+  },
+  "4ad2451c754b6f061f1885ddc167a51e": {
+    "url": "https://nl.linkedin.com/jobs/view/infra-cloud-solution-architect-at-gvb-4502671821?position=48&pageNum=0&refId=oFo3E32WNxzPmqMAVFQALQ%3D%3D&trackingId=P8BFqMDemSj3lKo0Z0ozuw%3D%3D",
+    "full_time": true,
+    "title": "Infra (Cloud) Solution Architect",
+    "company_name": "GVB",
+    "location": "Amsterdam, North Holland, Netherlands",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.204889"
+  },
+  "c2bfcfdee54009500fe2f4ce6d69b0c3": {
+    "url": "https://nl.linkedin.com/jobs/view/devops-engineer-at-health-cloud-initiative-4502635892?position=6&pageNum=0&refId=7MGVlhzjq2YThkeJSSDWSA%3D%3D&trackingId=7rZHXIkJZAqhEJuThbG1UA%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer",
+    "company_name": "Health Cloud Initiative",
+    "location": "Amsterdam Area",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.214803"
+  },
+  "6583a8268605d18755139a1faf6dd429": {
+    "url": "https://nl.linkedin.com/jobs/view/devops-engineer-ci-cd-automation-at-elevation-group-4502684541?position=8&pageNum=0&refId=7MGVlhzjq2YThkeJSSDWSA%3D%3D&trackingId=uLG8524kiTn7VJqvTM3KTQ%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer CI/CD & Automation",
+    "company_name": "Elevation Group",
+    "location": "Utrecht, Netherlands",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.214807"
+  },
+  "ad056bcec50e22dd2643613880725b8d": {
+    "url": "https://nl.linkedin.com/jobs/view/devops-automation-engineer-at-schuberg-philis-4501967802?position=16&pageNum=0&refId=7MGVlhzjq2YThkeJSSDWSA%3D%3D&trackingId=gigFQ%2Fd07pzCgGoxbucvTQ%3D%3D",
+    "full_time": true,
+    "title": "DevOps Automation Engineer",
+    "company_name": "Schuberg Philis",
+    "location": "Schiphol-Rijk, North Holland, Netherlands",
+    "posted_date": "2026-12-14",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.214821"
+  },
+  "53d35f39eb28769519cc774c8704b28f": {
+    "url": "https://nl.linkedin.com/jobs/view/devops-engineer-at-info-digital-decoded-4502664539?position=41&pageNum=0&refId=7MGVlhzjq2YThkeJSSDWSA%3D%3D&trackingId=9fYvJvUsMVf3Ei0G%2FKQtcw%3D%3D",
+    "full_time": true,
+    "title": "DevOps Engineer",
+    "company_name": "INFO - Digital Decoded",
+    "location": "Amsterdam, North Holland, Netherlands",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.214845"
+  },
+  "f9f81e417f6f1a909b32a23e8576234c": {
+    "url": "https://nl.linkedin.com/jobs/view/platform-devops-engineer-linux-cloud-native-at-prorail-4501836962?position=54&pageNum=0&refId=7MGVlhzjq2YThkeJSSDWSA%3D%3D&trackingId=4FHjM71zml9hZzmMVnmv6A%3D%3D",
+    "full_time": true,
+    "title": "Platform DevOps engineer (Linux & Cloud Native)",
+    "company_name": "ProRail",
+    "location": "Utrecht, Utrecht, Netherlands",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.214868"
+  },
+  "41d1d4773e8680cf0c57e5bdb3277194": {
+    "url": "https://nl.linkedin.com/jobs/view/platform-engineer-cloud-kubernetes-ai-infrastructure-at-progressive-4502663545?position=53&pageNum=0&refId=PQlxtRIs4Zac3JabHG9lkQ%3D%3D&trackingId=Ln471GE1h6E3Az6BLcK97g%3D%3D",
+    "full_time": true,
+    "title": "Platform Engineer | Cloud, Kubernetes & AI Infrastructure",
+    "company_name": "Progressive",
+    "location": "Utrecht, Utrecht, Netherlands",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.224764"
+  },
+  "fc37f8ac93d0b1b1173743a8b967a1fd": {
+    "url": "https://cz.linkedin.com/jobs/view/cloud-native-systems-engineer-%E2%80%93-kubernetes-ai-workloads-tieto-tech-consulting-m-f-d-at-tieto-4502689897?position=60&pageNum=0&refId=xsut3q%2FScykeV%2FEDe9nOkw%3D%3D&trackingId=Z%2B4w3TWCtyzCOAPNwwj5eQ%3D%3D",
+    "full_time": true,
+    "title": "Cloud Native Systems Engineer \u2013 Kubernetes & AI Workloads - Tieto Tech Consulting (m/f/d)",
+    "company_name": "Tieto",
+    "location": "Brno, South Moravia, Czechia",
+    "posted_date": "2026-12-15",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.279131"
+  },
+  "7047b06e0cbba14a921b30c0f659b9dc": {
+    "url": "https://cz.linkedin.com/jobs/view/systems-engineer-cloud-at-fnz-4471459316?position=59&pageNum=0&refId=FJnJJcNGwUyq55rgMHNhwg%3D%3D&trackingId=QEEhMjxcpYQLHLhVB2kEXg%3D%3D",
+    "full_time": true,
+    "title": "Systems Engineer Cloud",
+    "company_name": "FNZ",
+    "location": "Brno, South Moravia, Czechia",
+    "posted_date": "2026-11-28",
+    "description": null,
+    "first_seen": "2026-12-16T19:40:07.329273"
   }
 }
