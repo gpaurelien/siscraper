@@ -4,11 +4,17 @@ This list gets updated daily.
 
 Posted on refers to the date when the offer was posted on LinkedIn.
 
-Total: 2104 offers  
+Total: 2113 offers  
 - Internships: 85  
-- Full-time: 2019
+- Full-time: 2028
 
 ## Internships (85 offers)
+
+### IBM
+- **Position:** IBM internship Azure Cloud Developer with French or German language
+- **Location:** Bucharest, Bucharest, Romania
+- **Posted on:** 2026-12-28
+- [Apply here](https://ro.linkedin.com/jobs/view/ibm-internship-azure-cloud-developer-with-french-or-german-language-at-ibm-4504787879?position=58&pageNum=0&refId=F7S4%2BbnXVudqp5WtPvP4mA%3D%3D&trackingId=COfWGHM7hHawEdaSzXtmsA%3D%3D)
 
 ### Analog Devices
 - **Position:** Software QA Intern
@@ -514,14 +520,140 @@ Total: 2104 offers
 - **Posted on:** 2026-11-03
 - [Apply here](https://at.linkedin.com/jobs/view/software-engineer-intern-at-bitmovin-4486891086?position=59&pageNum=0&refId=%2F0%2FV0Z3fuGxy15dowME6Jw%3D%3D&trackingId=Lm9qJQYEN3AgQRYKuKDv7g%3D%3D)
 
-### delaware BeLux
-- **Position:** Internship SAP Public Cloud & AI
-- **Location:** Ghent, Flemish Region, Belgium
-- **Posted on:** 2026-11-02
-- [Apply here](https://be.linkedin.com/jobs/view/internship-sap-public-cloud-ai-at-delaware-belux-4486138479?position=35&pageNum=0&refId=t2szEgudEUrIizyVKjAbYg%3D%3D&trackingId=ybfiNtQINL%2F97HSYBFRbRw%3D%3D)
 
+## Full-time positions (2028 offers)
 
-## Full-time positions (2019 offers)
+### Free-Work
+- **Position:** Ingénieur DevOps / Platform Engineer – GitLab CI/CD, OpenShift, Kubernetes, Helm & Vault (H/F)
+- **Location:** Corbeil-Essonnes, Île-de-France, France
+- **Posted on:** 2027-01-01
+- [Apply here](https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-devops-platform-engineer-%E2%80%93-gitlab-ci-cd-openshift-kubernetes-helm-vault-h-f-at-free-work-4505781525?position=52&pageNum=0&refId=qGUCTnH%2BvoW8xaU19E6JUg%3D%3D&trackingId=E4kez%2BxFqnaoxZF5%2FxhDeQ%3D%3D)
+
+### XXXLdigital – Part of XXXL Group
+- **Position:** Cloud Platform Engineer (m/w/d)
+- **Location:** Wels, Upper Austria, Austria
+- **Posted on:** 2027-01-01
+- [Apply here](https://at.linkedin.com/jobs/view/cloud-platform-engineer-m-w-d-at-xxxldigital-%E2%80%93-part-of-xxxl-group-4505793551?position=26&pageNum=0&refId=yEF8f%2FKR0%2FKwVO0s9CRA3Q%3D%3D&trackingId=Kth7wdwDVsZsJox0RSodcA%3D%3D)
+
+### ISG International Service Group
+- **Position:** IT Systems Engineer für Infrastruktur (w/m/d)
+- **Location:** Brunn am Gebirge, Lower Austria, Austria
+- **Posted on:** 2027-01-01
+- [Apply here](https://at.linkedin.com/jobs/view/it-systems-engineer-f%C3%BCr-infrastruktur-w-m-d-at-isg-international-service-group-4505771383?position=37&pageNum=0&refId=ksUrIEOqOlXIvL49gG6s1g%3D%3D&trackingId=MQbL5zT8fZrj5W1d5o6NMw%3D%3D)
+
+### Bene
+- **Position:** IT Infrastructure Engineer (all genders)
+- **Location:** Waidhofen, Lower Austria, Austria
+- **Posted on:** 2027-01-01
+- [Apply here](https://at.linkedin.com/jobs/view/it-infrastructure-engineer-all-genders-at-bene-4479210601?position=60&pageNum=0&refId=ksUrIEOqOlXIvL49gG6s1g%3D%3D&trackingId=pJwyZRWqkAM%2FRkiKMvCNhA%3D%3D)
+
+### KONGSBERG
+- **Position:** Combat System Infrastructure Engineer
+- **Location:** Kongsberg, Viken, Norway
+- **Posted on:** 2027-01-01
+- [Apply here](https://no.linkedin.com/jobs/view/combat-system-infrastructure-engineer-at-kongsberg-4506760848?position=53&pageNum=0&refId=%2FrbUJk0e7MkhjSBXb6q7hg%3D%3D&trackingId=QENwGIJZyniZLQKcccTxOA%3D%3D)
+
+### Nimber
+- **Position:** DevOps Engineer | Infrastructure & Application Production
+- **Location:** Porto, Portugal
+- **Posted on:** 2026-12-31
+- [Apply here](https://pt.linkedin.com/jobs/view/devops-engineer-infrastructure-application-production-at-nimber-4505745055?position=53&pageNum=0&refId=xB5YvY7MTJJAOr6UfTAPqQ%3D%3D&trackingId=N8%2BpK7iFhUKdsieQcpUbMw%3D%3D)
+
+### Allot
+- **Position:** DevOps Engineer
+- **Location:** Las Rozas de Madrid, Community of Madrid, Spain
+- **Posted on:** 2026-12-31
+- [Apply here](https://es.linkedin.com/jobs/view/devops-engineer-at-allot-4505742429?position=33&pageNum=0&refId=B7e68MSRWkNqvd3LCWYluA%3D%3D&trackingId=hr8VTpTp5fqHy8fDEwZHFQ%3D%3D)
+
+### Group-IB
+- **Position:** DevOps Engineer (Bare-Metal / On-Premise) — Remote
+- **Location:** Bilbao, Basque Country, Spain
+- **Posted on:** 2026-12-31
+- [Apply here](https://es.linkedin.com/jobs/view/devops-engineer-bare-metal-on-premise-%E2%80%94-remote-at-group-ib-4507589485?position=6&pageNum=0&refId=lHrF0qZ8ax%2BA15PJZXnTgw%3D%3D&trackingId=Hl5%2F8CFlQoDP4zKt%2BKx%2BAA%3D%3D)
+
+### Nomadia
+- **Position:** Ingénieur CloudOps & Infrastructure
+- **Location:** Paris, Île-de-France, France
+- **Posted on:** 2026-12-31
+- [Apply here](https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-cloudops-infrastructure-at-nomadia-4507578723?position=4&pageNum=0&refId=hpwsNmDpFPU1hVACdeilxQ%3D%3D&trackingId=%2BxOX9fKEquWyZmPQr4uEpQ%3D%3D)
+
+### Rocken®
+- **Position:** Junior Cloud Engineer – Microsoft Azure (m/w/d)
+- **Location:** Baden, Aargau, Switzerland
+- **Posted on:** 2026-12-31
+- [Apply here](https://ch.linkedin.com/jobs/view/junior-cloud-engineer-%E2%80%93-microsoft-azure-m-w-d-at-rocken%C2%AE-4506748369?position=3&pageNum=0&refId=Wz7cuY2PFNJLmZv%2B6k5cXA%3D%3D&trackingId=e8LiCyiWjtzq4NY8X9N2pQ%3D%3D)
+
+### Rocken®
+- **Position:** Azure Cloud Engineer – Infrastruktur & PaaS (m/w/d)
+- **Location:** Zurich, Zurich, Switzerland
+- **Posted on:** 2026-12-31
+- [Apply here](https://ch.linkedin.com/jobs/view/azure-cloud-engineer-%E2%80%93-infrastruktur-paas-m-w-d-at-rocken%C2%AE-4506748358?position=5&pageNum=0&refId=Wz7cuY2PFNJLmZv%2B6k5cXA%3D%3D&trackingId=zX6CQJK7J4C2O5NMVFLzIg%3D%3D)
+
+### Rocken®
+- **Position:** Cloud DevOps Engineer – CI/CD & Automation (m/w/d)
+- **Location:** Winterthur, Zurich, Switzerland
+- **Posted on:** 2026-12-31
+- [Apply here](https://ch.linkedin.com/jobs/view/cloud-devops-engineer-%E2%80%93-ci-cd-automation-m-w-d-at-rocken%C2%AE-4506741583?position=2&pageNum=0&refId=bFjvflzNf4ziMYuJ8EnA6g%3D%3D&trackingId=Jf2%2FKoJ4s0bBQasZA13GoQ%3D%3D)
+
+### Rocken®
+- **Position:** Cloud Engineer:in – Infrastructure as Code & Terraform (m/w/d)
+- **Location:** Olten, Solothurn, Switzerland
+- **Posted on:** 2026-12-31
+- [Apply here](https://ch.linkedin.com/jobs/view/cloud-engineer-in-%E2%80%93-infrastructure-as-code-terraform-m-w-d-at-rocken%C2%AE-4506758045?position=42&pageNum=0&refId=bFjvflzNf4ziMYuJ8EnA6g%3D%3D&trackingId=%2FMxxa9kyX4NxLrkUvl%2FRsQ%3D%3D)
+
+### Rocken®
+- **Position:** Cloud Infrastructure Engineer – VMware & Private Cloud (m/w/d)
+- **Location:** Rapperswil-Jona, St Gallen, Switzerland
+- **Posted on:** 2026-12-31
+- [Apply here](https://ch.linkedin.com/jobs/view/cloud-infrastructure-engineer-%E2%80%93-vmware-private-cloud-m-w-d-at-rocken%C2%AE-4506757193?position=2&pageNum=0&refId=iFh6kC5%2BAzjXhbmqHXJB8g%3D%3D&trackingId=DueAaWbt4UTVAty4NRLoig%3D%3D)
+
+### Rocken®
+- **Position:** Cloud Site Reliability Engineer (m/w/d)
+- **Location:** Thusis, Graubünden, Switzerland
+- **Posted on:** 2026-12-31
+- [Apply here](https://ch.linkedin.com/jobs/view/cloud-site-reliability-engineer-m-w-d-at-rocken%C2%AE-4506756229?position=6&pageNum=0&refId=Fd7gVY02fE1h%2B85elPUMnQ%3D%3D&trackingId=FeTNMvdyEZC66JiwJAfTFw%3D%3D)
+
+### Netconomy
+- **Position:** Systems Engineer (f/m/x)
+- **Location:** Graz, Styria, Austria
+- **Posted on:** 2026-12-31
+- [Apply here](https://at.linkedin.com/jobs/view/systems-engineer-f-m-x-at-netconomy-4505746415?position=46&pageNum=0&refId=E0cyQlFidU9jIupePBAkSQ%3D%3D&trackingId=fwWz6mN1L2aN%2FIeMdRRHvw%3D%3D)
+
+### Nexer Group
+- **Position:** CLOUD ENGINEER AWS TO WEB MANUALS
+- **Location:** Malmo, Skåne County, Sweden
+- **Posted on:** 2026-12-31
+- [Apply here](https://se.linkedin.com/jobs/view/cloud-engineer-aws-to-web-manuals-at-nexer-group-4481468969?position=57&pageNum=0&refId=NyzSSGhu01Ezg%2FvH2%2BP1RA%3D%3D&trackingId=8wXXug1LwpPa%2FE6F%2BA7JwA%3D%3D)
+
+### LeadDesk
+- **Position:** Platform Engineer
+- **Location:** Uppsala, Uppsala County, Sweden
+- **Posted on:** 2026-12-31
+- [Apply here](https://se.linkedin.com/jobs/view/platform-engineer-at-leaddesk-4507800475?position=47&pageNum=0&refId=DBFKVfvzj6g2cA5SVcKNHg%3D%3D&trackingId=B6PW1uHULBA4UlpzZgGQNw%3D%3D)
+
+### BearingPoint
+- **Position:** Agentic AI Platform Engineer
+- **Location:** Oslo, Oslo, Norway
+- **Posted on:** 2026-12-31
+- [Apply here](https://no.linkedin.com/jobs/view/agentic-ai-platform-engineer-at-bearingpoint-4482219364?position=6&pageNum=0&refId=FS%2FhEVaXFf%2F6ifPMe6gMWQ%3D%3D&trackingId=zvOmPlQnBDUR8s2xCbiU5w%3D%3D)
+
+### Bouvet ASA
+- **Position:** Vil du forme fremtidens skyplattformer som Cloud Engineer?
+- **Location:** Trondheim, Trøndelag, Norway
+- **Posted on:** 2026-12-31
+- [Apply here](https://no.linkedin.com/jobs/view/vil-du-forme-fremtidens-skyplattformer-som-cloud-engineer%3F-at-bouvet-asa-4466402506?position=30&pageNum=0&refId=FS%2FhEVaXFf%2F6ifPMe6gMWQ%3D%3D&trackingId=kNAOhKHlyk9PVrvQQR5FxA%3D%3D)
+
+### Tergos
+- **Position:** AWS Devops Engineer - Niel
+- **Location:** Niel, Flemish Region, Belgium
+- **Posted on:** 2026-12-31
+- [Apply here](https://be.linkedin.com/jobs/view/aws-devops-engineer-niel-at-tergos-4506717179?position=45&pageNum=0&refId=CkEMuD9yjcgCAoNnS1t2Mg%3D%3D&trackingId=XjOlfncZBibpMpjzqFbIfw%3D%3D)
+
+### MEERAB GROUP
+- **Position:** Cloud Platform Engineer
+- **Location:** Brussels, Brussels Region, Belgium
+- **Posted on:** 2026-12-31
+- [Apply here](https://be.linkedin.com/jobs/view/cloud-platform-engineer-at-meerab-group-4507832831?position=12&pageNum=0&refId=Da4ALbzg%2FgOXRO2oWaPBvA%3D%3D&trackingId=Da29ZjKrTKwHXbNY3IbbaQ%3D%3D)
 
 ### Deloitte
 - **Position:** Platform Engineer - Developer Experience
@@ -607,6 +739,18 @@ Total: 2104 offers
 - **Posted on:** 2026-12-30
 - [Apply here](https://nl.linkedin.com/jobs/view/devops-engineer-at-jobgether-4506536409?position=49&pageNum=0&refId=x3RvVEbt4NOsLo2ERJPOhA%3D%3D&trackingId=IcV9Uqfv1Z50bCjE%2FeIDfA%3D%3D)
 
+### Capgemini
+- **Position:** Ingénieure / Ingénieur DevOps - Go et Kubernetes
+- **Location:** Nantes, Pays de la Loire, France
+- **Posted on:** 2026-12-30
+- [Apply here](https://fr.linkedin.com/jobs/view/ing%C3%A9nieure-ing%C3%A9nieur-devops-go-et-kubernetes-at-capgemini-4448886316?position=28&pageNum=0&refId=qGUCTnH%2BvoW8xaU19E6JUg%3D%3D&trackingId=JJvmJWIYU%2FTJ4QQfxXlFJg%3D%3D)
+
+### Lumera
+- **Position:** Platform Engineer
+- **Location:** Stockholm, Stockholm County, Sweden
+- **Posted on:** 2026-12-30
+- [Apply here](https://se.linkedin.com/jobs/view/platform-engineer-at-lumera-4506506933?position=55&pageNum=0&refId=NyzSSGhu01Ezg%2FvH2%2BP1RA%3D%3D&trackingId=i0Yk6GwyQfKCRAclUOOzqw%3D%3D)
+
 ### team.it
 - **Position:** DevOps Engineer
 - **Location:** Portugal
@@ -672,6 +816,24 @@ Total: 2104 offers
 - **Location:** Utrecht, Netherlands
 - **Posted on:** 2026-12-29
 - [Apply here](https://nl.linkedin.com/jobs/view/devops-engineer-at-fitexa-4506248319?position=29&pageNum=0&refId=x3RvVEbt4NOsLo2ERJPOhA%3D%3D&trackingId=M%2FxfDwqNKKbyqWK%2BkZ4smQ%3D%3D)
+
+### IDW
+- **Position:** DevOps Engineer
+- **Location:** Lisbon, Portugal
+- **Posted on:** 2026-12-29
+- [Apply here](https://pt.linkedin.com/jobs/view/devops-engineer-at-idw-4507054520?position=58&pageNum=0&refId=xB5YvY7MTJJAOr6UfTAPqQ%3D%3D&trackingId=i41KfIpoeePAbpbvW0NdYQ%3D%3D)
+
+### oXya
+- **Position:** Architecte Solution Cloud AWS (H/F)
+- **Location:** Issy-les-Moulineaux, Île-de-France, France
+- **Posted on:** 2026-12-29
+- [Apply here](https://fr.linkedin.com/jobs/view/architecte-solution-cloud-aws-h-f-at-oxya-4491119002?position=58&pageNum=0&refId=M6pmqPz2xwaImurFDCY59g%3D%3D&trackingId=1%2B40xo%2BAmoEu2rc1yEic9A%3D%3D)
+
+### QoQa
+- **Position:** Cloud Engineer
+- **Location:** Bussigny, Vaud, Switzerland
+- **Posted on:** 2026-12-29
+- [Apply here](https://ch.linkedin.com/jobs/view/cloud-engineer-at-qoqa-4499287154?position=58&pageNum=0&refId=Wz7cuY2PFNJLmZv%2B6k5cXA%3D%3D&trackingId=UvczooKX2AMF6V1%2FwQJ3bg%3D%3D)
 
 ### Devoteam
 - **Position:** Distributed Cloud | DevOps Azure Engineer
@@ -817,11 +979,29 @@ Total: 2104 offers
 - **Posted on:** 2026-12-28
 - [Apply here](https://nl.linkedin.com/jobs/view/google-cloud-architect-ai-orchestration-platform-engineering-at-xebia-4506859188?position=35&pageNum=0&refId=induf8d2Cwo%2B9B48D7eh9Q%3D%3D&trackingId=LjSaCJoqo9CX7SCwhfMGnw%3D%3D)
 
+### yellowshark® AG
+- **Position:** IT Cloud Spezialist (m/w, 80-100%)
+- **Location:** Zurich, Zurich, Switzerland
+- **Posted on:** 2026-12-28
+- [Apply here](https://ch.linkedin.com/jobs/view/it-cloud-spezialist-m-w-80-100%25-at-yellowshark%C2%AE-ag-4504751564?position=54&pageNum=0&refId=Wz7cuY2PFNJLmZv%2B6k5cXA%3D%3D&trackingId=9dnAWoDukS6UC4kd5Rt48A%3D%3D)
+
 ### Deutsche Bank
 - **Position:** DevOps Engineer
 - **Location:** Bucharest, Romania
 - **Posted on:** 2026-12-26
 - [Apply here](https://ro.linkedin.com/jobs/view/devops-engineer-at-deutsche-bank-4506619130?position=36&pageNum=0&refId=Hq4f4qrRQZ%2F73zC6oKbkcQ%3D%3D&trackingId=8pzNS8oaO6E1l6ayxZSjGg%3D%3D)
+
+### Giesecke+Devrient
+- **Position:** Cloud DevOps Engineer
+- **Location:** El Prat de Llobregat, Catalonia, Spain
+- **Posted on:** 2026-12-26
+- [Apply here](https://es.linkedin.com/jobs/view/cloud-devops-engineer-at-giesecke%2Bdevrient-4489575430?position=57&pageNum=0&refId=z1EPWCWhHUjNRcLDagukTg%3D%3D&trackingId=Tx%2BddFDp9%2BZ061q9t59F4A%3D%3D)
+
+### Everpure
+- **Position:** Python Software Engineer - Infrastructure & Platform
+- **Location:** Prague, Prague, Czechia
+- **Posted on:** 2026-12-26
+- [Apply here](https://cz.linkedin.com/jobs/view/python-software-engineer-infrastructure-platform-at-everpure-4489284798?position=16&pageNum=0&refId=JTPj9PHLz03lLzbLEUzCIA%3D%3D&trackingId=CFKFjgU2PmDoPW48Ve6yHQ%3D%3D)
 
 ### Free-Work
 - **Position:** DevOps Engineer H/F
@@ -1194,6 +1374,12 @@ Total: 2104 offers
 - **Location:** Brno, South Moravia, Czechia
 - **Posted on:** 2026-12-23
 - [Apply here](https://cz.linkedin.com/jobs/view/cloud-engineer-at-uniqa-cz-4504908580?position=20&pageNum=0&refId=tqudphy1LmDVTF6E2kx8LA%3D%3D&trackingId=lVkOZK%2BzY1AdqSXBr9plfw%3D%3D)
+
+### LeadDesk
+- **Position:** Platform Engineer
+- **Location:** Helsinki, Uusimaa, Finland
+- **Posted on:** 2026-12-23
+- [Apply here](https://fi.linkedin.com/jobs/view/platform-engineer-at-leaddesk-4505730550?position=54&pageNum=0&refId=z3zPJdbCBm6d97KtOyoEfw%3D%3D&trackingId=o68y8Syis20CmIt6dTJEbw%3D%3D)
 
 ### KCS iT
 - **Position:** DevOps
@@ -1633,6 +1819,12 @@ Total: 2104 offers
 - **Posted on:** 2026-12-21
 - [Apply here](https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-devops-confirm%C3%A9-f-h-at-padoa-4433271729?position=54&pageNum=0&refId=DiWC1%2FjlujWHI0Jj6odZFg%3D%3D&trackingId=%2BjMJqLr0xq5xnEhQFAqXNw%3D%3D)
 
+### UNIQA CZ
+- **Position:** AI Platform Engineer
+- **Location:** Brno, South Moravia, Czechia
+- **Posted on:** 2026-12-21
+- [Apply here](https://cz.linkedin.com/jobs/view/ai-platform-engineer-at-uniqa-cz-4503669807?position=45&pageNum=0&refId=ycHCaY3LgZCnYJ1fRH8miw%3D%3D&trackingId=IlZJT8kf4JPE3LrlmE%2FaLw%3D%3D)
+
 ### Brunel
 - **Position:** Platform Engineer
 - **Location:** Assen, Drenthe, Netherlands
@@ -1657,6 +1849,12 @@ Total: 2104 offers
 - **Posted on:** 2026-12-20
 - [Apply here](https://nl.linkedin.com/jobs/view/site-reliability-engineer-%E2%80%93-overheid-zorg-en-welzijn-at-cgi-nederland-4484991389?position=26&pageNum=0&refId=6PGV8S6l2hP0AB00jVEkLQ%3D%3D&trackingId=6xLruAcm9c9XpcSackLpZQ%3D%3D)
 
+### BetaIT
+- **Position:** Python / Golang / DevOps
+- **Location:** Groningen, Netherlands
+- **Posted on:** 2026-12-20
+- [Apply here](https://nl.linkedin.com/jobs/view/python-golang-devops-at-betait-4504541487?position=60&pageNum=0&refId=t8%2BcDOtJSviZL66xHlZZTQ%3D%3D&trackingId=65epjuH20ui7ERz7TNhZ5g%3D%3D)
+
 ### WLG
 - **Position:** Cloud Infrastructure Engineer (L2/L3, IaaS, PaaS) for NATO with security clearance
 - **Location:** Braine-l’Alleud, Walloon Region, Belgium
@@ -1674,6 +1872,12 @@ Total: 2104 offers
 - **Location:** Utrecht, Utrecht, Netherlands
 - **Posted on:** 2026-12-19
 - [Apply here](https://nl.linkedin.com/jobs/view/devops-engineer-at-hybrit-4502595388?position=25&pageNum=0&refId=8kBWodPldNXu1o59wcBNVg%3D%3D&trackingId=NMyofFMkxvey8xrl%2BWBDzw%3D%3D)
+
+### KBC Bank & Verzekering
+- **Position:** Platform Engineer - API Security & Automation
+- **Location:** Antwerp, Flemish Region, Belgium
+- **Posted on:** 2026-12-19
+- [Apply here](https://be.linkedin.com/jobs/view/platform-engineer-api-security-automation-at-kbc-bank-verzekering-4495884730?position=60&pageNum=0&refId=Da4ALbzg%2FgOXRO2oWaPBvA%3D%3D&trackingId=QZ6jzDujX80fiIkB8s8ckQ%3D%3D)
 
 ### Match Profiler
 - **Position:** Cloud Engineer (Azure) (m/f)
@@ -2022,6 +2226,24 @@ Total: 2104 offers
 - **Location:** Nieuwegein, Utrecht, Netherlands
 - **Posted on:** 2026-12-18
 - [Apply here](https://nl.linkedin.com/jobs/view/azure-solution-architect-%E2%80%93-cloud-ai-at-sopra-steria-4496370563?position=30&pageNum=0&refId=9XLSOM9tOZJbvb5KLUTVgA%3D%3D&trackingId=dGoi9r83%2BEBEmAAOEWDIEQ%3D%3D)
+
+### Indra Group
+- **Position:** DevOps Engineer
+- **Location:** Greater Madrid Metropolitan Area
+- **Posted on:** 2026-12-18
+- [Apply here](https://es.linkedin.com/jobs/view/devops-engineer-at-indra-group-4337250156?position=59&pageNum=0&refId=z1EPWCWhHUjNRcLDagukTg%3D%3D&trackingId=Lu1RBUZDNFlJS6Otzs9zag%3D%3D)
+
+### Cisco
+- **Position:** Software Engineer - Splunk
+- **Location:** Cracow, Małopolskie, Poland
+- **Posted on:** 2026-12-18
+- [Apply here](https://pl.linkedin.com/jobs/view/software-engineer-splunk-at-cisco-4471831850?position=59&pageNum=0&refId=V94PbIAp4dmJXdXnI6rXKQ%3D%3D&trackingId=QkCAX4C9V%2FpSiGT1ZdVPsQ%3D%3D)
+
+### Vector Talent
+- **Position:** IT Infrastructure Engineer - Rotterdam
+- **Location:** Rotterdam, South Holland, Netherlands
+- **Posted on:** 2026-12-18
+- [Apply here](https://nl.linkedin.com/jobs/view/it-infrastructure-engineer-rotterdam-at-vector-talent-4503463399?position=19&pageNum=0&refId=y5e5Zfb4vHTC0UtKwPkI0w%3D%3D&trackingId=tdwOxj%2Bz%2BsfrzKfLP1bm%2FQ%3D%3D)
 
 ### Affinity
 - **Position:** DevOps Engineer
@@ -2671,6 +2893,18 @@ Total: 2104 offers
 - **Posted on:** 2026-12-15
 - [Apply here](https://pt.linkedin.com/jobs/view/site-reliability-engineer-at-singlestore-4474622203?position=7&pageNum=0&refId=IVQHq8crgnUQ5CIFsqgwng%3D%3D&trackingId=z0Em5160n%2BBs9xLiNEc6XA%3D%3D)
 
+### DXC Technology
+- **Position:** Ingeniero/a DevOps
+- **Location:** Spain
+- **Posted on:** 2026-12-15
+- [Apply here](https://es.linkedin.com/jobs/view/ingeniero-a-devops-at-dxc-technology-4382479388?position=58&pageNum=0&refId=z1EPWCWhHUjNRcLDagukTg%3D%3D&trackingId=w8toMHFemnbPBYO9tpk7zQ%3D%3D)
+
+### Capgemini
+- **Position:** Cloud Engineer (Cloud-native, AWS/Azure/GCP)
+- **Location:** Gdańsk, Pomorskie, Poland
+- **Posted on:** 2026-12-15
+- [Apply here](https://pl.linkedin.com/jobs/view/cloud-engineer-cloud-native-aws-azure-gcp-at-capgemini-4501456935?position=51&pageNum=0&refId=pt7VAshShStA%2Bn3Cni98vg%3D%3D&trackingId=o%2BcsZNHllxC8k%2BQK%2FeUapQ%3D%3D)
+
 ### Claranet Portugal
 - **Position:** Software & Solutions Architect - (Lisboa - HÃ­brido)
 - **Location:** Lisbon, Lisbon, Portugal
@@ -2893,6 +3127,30 @@ Total: 2104 offers
 - **Posted on:** 2026-12-14
 - [Apply here](https://ro.linkedin.com/jobs/view/systems-infrastructure-engineer-linux-based-at-hksw-studios-4497811027?position=60&pageNum=0&refId=t8fry5I05xgy9CXHvfxFqg%3D%3D&trackingId=gfin4KGAvp8VNo4myoUUiA%3D%3D)
 
+### KCS iT
+- **Position:** DevOps Engineer
+- **Location:** Lisbon Metropolitan Area
+- **Posted on:** 2026-12-14
+- [Apply here](https://pt.linkedin.com/jobs/view/devops-engineer-at-kcs-it-4501242704?position=58&pageNum=0&refId=uhTyt2DXW4Av9tZOp961%2BQ%3D%3D&trackingId=e7Kw4kWhKAylAaTWGRMdLg%3D%3D)
+
+### Aubay Spain
+- **Position:** DevSecOps / Platform Engineer
+- **Location:** Madrid, Community of Madrid, Spain
+- **Posted on:** 2026-12-14
+- [Apply here](https://es.linkedin.com/jobs/view/devsecops-platform-engineer-at-aubay-spain-4499991192?position=60&pageNum=0&refId=z1EPWCWhHUjNRcLDagukTg%3D%3D&trackingId=ExUJAxqWicM0f4GFb5ZNSw%3D%3D)
+
+### Sii Poland
+- **Position:** Cloud Data Engineer (f/m/x)
+- **Location:** Łódź, Łódzkie, Poland
+- **Posted on:** 2026-12-14
+- [Apply here](https://pl.linkedin.com/jobs/view/cloud-data-engineer-f-m-x-at-sii-poland-4500310340?position=52&pageNum=0&refId=pt7VAshShStA%2Bn3Cni98vg%3D%3D&trackingId=Ottt%2BsGC%2Fz6P00C9WCOsGw%3D%3D)
+
+### PKE
+- **Position:** DevOps / Cloud Engineer (m/w/d) - Kubernetes
+- **Location:** Klagenfurt, Carinthia, Austria
+- **Posted on:** 2026-12-14
+- [Apply here](https://at.linkedin.com/jobs/view/devops-cloud-engineer-m-w-d-kubernetes-at-pke-4491430365?position=7&pageNum=0&refId=XECh4FJfBpiQXQMMvLZ8Gw%3D%3D&trackingId=PtxMTL5JhbbfS0pxpDQSAQ%3D%3D)
+
 ### Collective.work
 - **Position:** Cloud Engineer - Permanent
 - **Location:** Madrid, Community of Madrid, Spain
@@ -2922,6 +3180,30 @@ Total: 2104 offers
 - **Location:** Vienna, Vienna, Austria
 - **Posted on:** 2026-12-13
 - [Apply here](https://at.linkedin.com/jobs/view/site-reliability-engineer-core-platform-f-m-d-at-talenthawk-4464890703?position=10&pageNum=0&refId=WOZA%2FQdwVR7V8NvvvC2d6Q%3D%3D&trackingId=p8HtEQRIPK1KK8vnhVJViA%3D%3D)
+
+### Devoteam
+- **Position:** Investment Sector | Infrastructure Engineer
+- **Location:** Porto, Porto, Portugal
+- **Posted on:** 2026-12-13
+- [Apply here](https://pt.linkedin.com/jobs/view/investment-sector-infrastructure-engineer-at-devoteam-4423900648?position=31&pageNum=0&refId=euOwr8KOJzbHm7GruUfYNA%3D%3D&trackingId=sUDQpTmCos4u0QGv0%2B4NgA%3D%3D)
+
+### Infor
+- **Position:** Cloud DevOps Engineer
+- **Location:** Wrocław, Dolnośląskie, Poland
+- **Posted on:** 2026-12-13
+- [Apply here](https://pl.linkedin.com/jobs/view/cloud-devops-engineer-at-infor-4438070872?position=57&pageNum=0&refId=pt7VAshShStA%2Bn3Cni98vg%3D%3D&trackingId=8gp8yuPoARqFSObcZwwrbg%3D%3D)
+
+### NTT DATA, Inc.
+- **Position:** Cloud Migration Engineer – AWS / Azure
+- **Location:** Bucharest, Bucharest, Romania
+- **Posted on:** 2026-12-13
+- [Apply here](https://ro.linkedin.com/jobs/view/cloud-migration-engineer-%E2%80%93-aws-azure-at-ntt-data-inc-4483493287?position=22&pageNum=0&refId=FWywON9bYxrCR%2FzyW0%2FA9g%3D%3D&trackingId=zs8KrXY9qYG3cSKU0pnAKQ%3D%3D)
+
+### Deloitte
+- **Position:** Cloud & AI Transformation Solution Architect | Digital Transformation | Prague
+- **Location:** Prague, Prague, Czechia
+- **Posted on:** 2026-12-13
+- [Apply here](https://cz.linkedin.com/jobs/view/cloud-ai-transformation-solution-architect-digital-transformation-prague-at-deloitte-4466900943?position=35&pageNum=0&refId=ycHCaY3LgZCnYJ1fRH8miw%3D%3D&trackingId=QILpzbM8pnfCrFQ%2FSP%2FXqQ%3D%3D)
 
 ### Elastic
 - **Position:** Software Engineer II Platform Observability and Analytics
@@ -2982,6 +3264,42 @@ Total: 2104 offers
 - **Location:** Bucharest, Bucharest, Romania
 - **Posted on:** 2026-12-12
 - [Apply here](https://ro.linkedin.com/jobs/view/devops-engineer-ship-software-that-can-t-afford-to-break-at-thales-4439792059?position=17&pageNum=0&refId=UOZY9ROEEDH2AME9jX8OoQ%3D%3D&trackingId=FwnZAaqCkmXJCtfFWgTOOw%3D%3D)
+
+### Concentrix
+- **Position:** Cloud Solution Architect (CSA) Exchange, Microsoft 365 Identity, Security & Compliance
+- **Location:** Cluj, Romania
+- **Posted on:** 2026-12-12
+- [Apply here](https://ro.linkedin.com/jobs/view/cloud-solution-architect-csa-exchange-microsoft-365-identity-security-compliance-at-concentrix-4491902988?position=58&pageNum=0&refId=FWywON9bYxrCR%2FzyW0%2FA9g%3D%3D&trackingId=T0ahYz8oEwyiIAHgLhXn0Q%3D%3D)
+
+### ACI Worldwide
+- **Position:** Site Reliability Engineer
+- **Location:** Timisoara Metropolitan Area
+- **Posted on:** 2026-12-12
+- [Apply here](https://ro.linkedin.com/jobs/view/site-reliability-engineer-at-aci-worldwide-4475975096?position=7&pageNum=0&refId=F7BdcWzknLGuw0TuKWlNfw%3D%3D&trackingId=CPE%2FCFMb6dfOiQxQW8qO9g%3D%3D)
+
+### Reaktor
+- **Position:** Platform Engineer (AWS), Gaming & Entertainment
+- **Location:** Helsinki Metropolitan Area
+- **Posted on:** 2026-12-12
+- [Apply here](https://fi.linkedin.com/jobs/view/platform-engineer-aws-gaming-entertainment-at-reaktor-4467853109?position=2&pageNum=0&refId=z3zPJdbCBm6d97KtOyoEfw%3D%3D&trackingId=AE3MP9rqsNy5sOzU9s44gQ%3D%3D)
+
+### Protime
+- **Position:** Platform Cloud Engineer
+- **Location:** Mechelen, Flemish Region, Belgium
+- **Posted on:** 2026-12-12
+- [Apply here](https://be.linkedin.com/jobs/view/platform-cloud-engineer-at-protime-4439495264?position=26&pageNum=0&refId=4Wz42%2F17RLlT4qRV9YlFjA%3D%3D&trackingId=AVbn5tm9%2FZZi0I62S9mrmg%3D%3D)
+
+### Devoteam
+- **Position:** Cloud Native Engineer
+- **Location:** Amsterdam, North Holland, Netherlands
+- **Posted on:** 2026-12-12
+- [Apply here](https://nl.linkedin.com/jobs/view/cloud-native-engineer-at-devoteam-4458347897?position=13&pageNum=0&refId=O7qs%2F5IMJodHgZ8p7jjVZw%3D%3D&trackingId=wfZpkhjnBv8U6JyfbCYrbg%3D%3D)
+
+### Royal Agrifirm Group
+- **Position:** IT Specialist Cloud
+- **Location:** Apeldoorn, Gelderland, Netherlands
+- **Posted on:** 2026-12-12
+- [Apply here](https://nl.linkedin.com/jobs/view/it-specialist-cloud-at-royal-agrifirm-group-4466288861?position=42&pageNum=0&refId=y5e5Zfb4vHTC0UtKwPkI0w%3D%3D&trackingId=5KMwLuIoR%2Fo9E9wUC%2FfSOA%3D%3D)
 
 ### Empa-T
 - **Position:** DevOps Engineer
@@ -3294,6 +3612,18 @@ Total: 2104 offers
 - **Location:** Amsterdam, North Holland, Netherlands
 - **Posted on:** 2026-12-11
 - [Apply here](https://nl.linkedin.com/jobs/view/site-reliability-engineer-data-platform-at-imc-trading-4466580395?position=51&pageNum=0&refId=6PGV8S6l2hP0AB00jVEkLQ%3D%3D&trackingId=bvQlJ1Cnam%2BopVJtzMtW5A%3D%3D)
+
+### NTT DATA Europe & Latam
+- **Position:** SAP Digital Cloud Architect Advisor
+- **Location:** Cluj-Napoca, Cluj, Romania
+- **Posted on:** 2026-12-11
+- [Apply here](https://ro.linkedin.com/jobs/view/sap-digital-cloud-architect-advisor-at-ntt-data-europe-latam-4446618977?position=44&pageNum=0&refId=FWywON9bYxrCR%2FzyW0%2FA9g%3D%3D&trackingId=1jci2E%2B7aIQN2T5KJ8TeIQ%3D%3D)
+
+### UNIQA Insurance Group
+- **Position:** DevOps Engineer (f/m/d) - Release & Transition AI Observability
+- **Location:** Vienna, Vienna, Austria
+- **Posted on:** 2026-12-11
+- [Apply here](https://at.linkedin.com/jobs/view/devops-engineer-f-m-d-release-transition-ai-observability-at-uniqa-insurance-group-4485312516?position=29&pageNum=0&refId=yEF8f%2FKR0%2FKwVO0s9CRA3Q%3D%3D&trackingId=yH%2FR7Ng32KjiOs9N1DUpOA%3D%3D)
 
 ### Closer Consulting
 - **Position:** DevOps Engineer
@@ -5461,6 +5791,12 @@ Total: 2104 offers
 - **Posted on:** 2026-12-02
 - [Apply here](https://nl.linkedin.com/jobs/view/cloud-infrastructure-architect-infrastructure-as-code-terraform-ansible-for-nato-with-security-clearance-at-wlg-4496969653?position=47&pageNum=0&refId=9XLSOM9tOZJbvb5KLUTVgA%3D%3D&trackingId=6uuh6dNupaqXB%2BSQyb%2FT9w%3D%3D)
 
+### Elva Group
+- **Position:** AWS Cloud Engineer (försvarsbolag)
+- **Location:** Stockholm, Stockholm County, Sweden
+- **Posted on:** 2026-12-02
+- [Apply here](https://se.linkedin.com/jobs/view/aws-cloud-engineer-f%C3%B6rsvarsbolag-at-elva-group-4496934343?position=60&pageNum=0&refId=NyzSSGhu01Ezg%2FvH2%2BP1RA%3D%3D&trackingId=bkpGhOmgC8pTgP3TRd8VCg%3D%3D)
+
 ### Intermedia Intelligent Communications
 - **Position:** DevOps Engineer - AWS
 - **Location:** Portugal
@@ -6667,6 +7003,12 @@ Total: 2104 offers
 - **Posted on:** 2026-11-25
 - [Apply here](https://pl.linkedin.com/jobs/view/devops-engineer-at-pharmalex-4474816237?position=50&pageNum=0&refId=vylkNx8vSxfWyoIrv2N4rg%3D%3D&trackingId=dk9G7oAYOxv%2F5skwSt5ldA%3D%3D)
 
+### MF Group AG
+- **Position:** DevOps Engineer (m/f/d)
+- **Location:** Chiasso, Ticino, Switzerland
+- **Posted on:** 2026-11-25
+- [Apply here](https://ch.linkedin.com/jobs/view/devops-engineer-m-f-d-at-mf-group-ag-4477616678?position=4&pageNum=0&refId=bFjvflzNf4ziMYuJ8EnA6g%3D%3D&trackingId=qsrpaapNASycX1vGdMdldQ%3D%3D)
+
 ### FOX IT
 - **Position:** Cloud & Data Platform Engineer (Azure AI/ML e Databricks)
 - **Location:** Lisbon, Lisbon, Portugal
@@ -7489,6 +7831,12 @@ Total: 2104 offers
 - **Posted on:** 2026-11-20
 - [Apply here](https://lu.linkedin.com/jobs/view/cloudops-engineer-at-cronos-europa-4492805777?position=1&pageNum=0&refId=Pr0UgpAxWa1Y5Y8XR%2Bi7lA%3D%3D&trackingId=EXEP7CyKnefk9KO49zjDNQ%3D%3D)
 
+### RoomPriceGenie
+- **Position:** Remote Cloud Security Engineer (m/f/d)
+- **Location:** Czechia
+- **Posted on:** 2026-11-20
+- [Apply here](https://cz.linkedin.com/jobs/view/remote-cloud-security-engineer-m-f-d-at-roompricegenie-4492956202?position=60&pageNum=0&refId=2%2B%2F0eQPVfnELjwA22SL9oA%3D%3D&trackingId=%2F3Mbo5IMrf%2BWVslK8x0qPw%3D%3D)
+
 ### Getinge
 - **Position:** Cloud Platform Engineer - Microsoft Azure (H/F)
 - **Location:** Lisbon, Lisbon, Portugal
@@ -8040,6 +8388,12 @@ Total: 2104 offers
 - **Location:** Spain
 - **Posted on:** 2026-11-18
 - [Apply here](https://es.linkedin.com/jobs/view/ingeniero-a-devops-azure-at-sotec-consulting-4483443262?position=59&pageNum=0&refId=4JmILIIvv8pI%2FunJZQ16QQ%3D%3D&trackingId=PguFDKt6h5Kov0eQCvnAig%3D%3D)
+
+### AIS
+- **Position:** Ingénieur DevOps Cloud F/H
+- **Location:** Niort, Nouvelle-Aquitaine, France
+- **Posted on:** 2026-11-18
+- [Apply here](https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-devops-cloud-f-h-at-ais-4492220749?position=59&pageNum=0&refId=M6pmqPz2xwaImurFDCY59g%3D%3D&trackingId=qN89DGJ83Zrm7m930ddk%2BQ%3D%3D)
 
 ### Lùkla Portugal
 - **Position:** AWS Cloud & DevOps Engineer
@@ -8916,6 +9270,12 @@ Total: 2104 offers
 - **Location:** Kontich, Flemish Region, Belgium
 - **Posted on:** 2026-11-13
 - [Apply here](https://be.linkedin.com/jobs/view/cloud-agent-at-arxus-4488905816?position=60&pageNum=0&refId=wVl0b%2FiHt7Gr9gHJj8FNMQ%3D%3D&trackingId=gcedpoliOwHkeE1C%2FCbGqw%3D%3D)
+
+### LIKSI
+- **Position:** Platform Engineer - Ingénieur DevOps (H/F)
+- **Location:** Nantes, Pays de la Loire, France
+- **Posted on:** 2026-11-13
+- [Apply here](https://fr.linkedin.com/jobs/view/platform-engineer-ing%C3%A9nieur-devops-h-f-at-liksi-4489821790?position=60&pageNum=0&refId=%2FPEB%2F6u6igB1zwn3X3CcYQ%3D%3D&trackingId=1CK5oVlXHw5atrLSCAYYSw%3D%3D)
 
 ### OpenSpring
 - **Position:** Arquiteto Cloud Azure
@@ -12330,310 +12690,4 @@ Total: 2104 offers
 - **Location:** Bioggio, Ticino, Switzerland
 - **Posted on:** 2026-11-03
 - [Apply here](https://ch.linkedin.com/jobs/view/cloud-infrastructure-architect-at-avaloq-4486039993?position=60&pageNum=0&refId=WdGO%2FPkiR2mupIiHzEXMFQ%3D%3D&trackingId=qcLNn1IXtPPAGGiiQUcM2A%3D%3D)
-
-### Dynatrace
-- **Position:** Software Engineering - Summer Internships 2027 (m/f/x) / Vienna
-- **Location:** Vienna, Vienna, Austria
-- **Posted on:** 2026-11-02
-- [Apply here](https://at.linkedin.com/jobs/view/software-engineering-summer-internships-2027-m-f-x-vienna-at-dynatrace-4486405898?position=2&pageNum=0&refId=KhZ5z7qofvZrUjGfAz0FGw%3D%3D&trackingId=uPK%2FOecozjsxDPi8m%2B69yg%3D%3D)
-
-### Dynatrace
-- **Position:** Software Engineering - Summer Internships 2027 (m/f/x) / Klagenfurt
-- **Location:** Klagenfurt, Carinthia, Austria
-- **Posted on:** 2026-11-02
-- [Apply here](https://at.linkedin.com/jobs/view/software-engineering-summer-internships-2027-m-f-x-klagenfurt-at-dynatrace-4486426312?position=4&pageNum=0&refId=KhZ5z7qofvZrUjGfAz0FGw%3D%3D&trackingId=rgZPLWmg0VYNF1vWjdd1Kw%3D%3D)
-
-### Closer Consulting
-- **Position:** Cloud Specialist
-- **Location:** Lisbon, Portugal
-- **Posted on:** 2026-11-02
-- [Apply here](https://pt.linkedin.com/jobs/view/cloud-specialist-at-closer-consulting-4484330346?position=17&pageNum=0&refId=pAsdj1Or4AoSKN%2FAsx78eA%3D%3D&trackingId=E6C0L3pTGSBGfyt8b5qp6g%3D%3D)
-
-### Swisscom
-- **Position:** DevOps Engineer (Ephor Team)
-- **Location:** Lisbon, Portugal
-- **Posted on:** 2026-11-02
-- [Apply here](https://pt.linkedin.com/jobs/view/devops-engineer-ephor-team-at-swisscom-4484379658?position=60&pageNum=0&refId=PduLECbw5fBSqhSFlUHpKg%3D%3D&trackingId=Dfm7l07b0aui4o%2BrFPjiBg%3D%3D)
-
-### Capitole
-- **Position:** Hybrid BCN - DevOps (Plataforma)
-- **Location:** Greater Barcelona Metropolitan Area
-- **Posted on:** 2026-11-02
-- [Apply here](https://es.linkedin.com/jobs/view/hybrid-bcn-devops-plataforma-at-capitole-4484349448?position=15&pageNum=0&refId=SCpR39YmmQS7Egl1xBFioQ%3D%3D&trackingId=5wOFsSVKdKaclrqX1gRrsQ%3D%3D)
-
-### dLocal
-- **Position:** DevOps Engineer
-- **Location:** Barcelona, Catalonia, Spain
-- **Posted on:** 2026-11-02
-- [Apply here](https://es.linkedin.com/jobs/view/devops-engineer-at-dlocal-4485775178?position=47&pageNum=0&refId=SCpR39YmmQS7Egl1xBFioQ%3D%3D&trackingId=T36jkFXbNBz%2BHg1qzgLprQ%3D%3D)
-
-### Lantek
-- **Position:** DevOps Engineer
-- **Location:** Bilbao, Basque Country, Spain
-- **Posted on:** 2026-11-02
-- [Apply here](https://es.linkedin.com/jobs/view/devops-engineer-at-lantek-4485717957?position=23&pageNum=0&refId=1ZETFLcMpeiFlFG962wR%2FQ%3D%3D&trackingId=ieTRP%2FNWAqW10V0%2BqSjPTA%3D%3D)
-
-### SCI Serviclients
-- **Position:** Técnico/a de Sistemas OpenShift | Kubernetes, Cloud y DevOps | Remoto
-- **Location:** Madrid, Community of Madrid, Spain
-- **Posted on:** 2026-11-02
-- [Apply here](https://es.linkedin.com/jobs/view/t%C3%A9cnico-a-de-sistemas-openshift-kubernetes-cloud-y-devops-remoto-at-sci-serviclients-4486145619?position=42&pageNum=0&refId=ED5kO3NgHjAIOkgR2JOwiQ%3D%3D&trackingId=akezuKQouSakXaKxbM0rmg%3D%3D)
-
-### Devoteam | Microsoft Partner
-- **Position:** Architecte Cloud Azure F/H
-- **Location:** Lyon, Auvergne-Rhône-Alpes, France
-- **Posted on:** 2026-11-02
-- [Apply here](https://fr.linkedin.com/jobs/view/architecte-cloud-azure-f-h-at-devoteam-microsoft-partner-4468712908?position=38&pageNum=0&refId=dorTLzNSH61MqODPcR4vJQ%3D%3D&trackingId=oc2j6xIPTE%2B4gu5F%2BWmmGw%3D%3D)
-
-### Devoteam | Microsoft Partner
-- **Position:** Cloud Ingénieur Azure F/H
-- **Location:** Lyon, Auvergne-Rhône-Alpes, France
-- **Posted on:** 2026-11-02
-- [Apply here](https://fr.linkedin.com/jobs/view/cloud-ing%C3%A9nieur-azure-f-h-at-devoteam-microsoft-partner-4468722238?position=4&pageNum=0&refId=dPxQmVBec1y8j2UTEIeEWQ%3D%3D&trackingId=JAfCHPevZD7%2F5xfBkbsbWQ%3D%3D)
-
-### Devoteam | AWS Partner
-- **Position:** Architecte Cloud AWS F/H
-- **Location:** Lyon, Auvergne-Rhône-Alpes, France
-- **Posted on:** 2026-11-02
-- [Apply here](https://fr.linkedin.com/jobs/view/architecte-cloud-aws-f-h-at-devoteam-aws-partner-4485733663?position=5&pageNum=0&refId=dPxQmVBec1y8j2UTEIeEWQ%3D%3D&trackingId=6RGDPsK%2BYtZCsfQ5jiEiHQ%3D%3D)
-
-### Wyll
-- **Position:** Ingénieur Cloud (Confirmé à Expert) - Multi-Cloud (AWS, GCP, Azure, Scaleway) - Toulouse
-- **Location:** Toulouse, Occitanie, France
-- **Posted on:** 2026-11-02
-- [Apply here](https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-cloud-confirm%C3%A9-%C3%A0-expert-multi-cloud-aws-gcp-azure-scaleway-toulouse-at-wyll-4485425885?position=41&pageNum=0&refId=dPxQmVBec1y8j2UTEIeEWQ%3D%3D&trackingId=X5usYkG5JBqLbMukvQsnUg%3D%3D)
-
-### ViaXoft
-- **Position:** Ingénieur DevOps confirmé (H/F)
-- **Location:** Marseille, Provence-Alpes-Côte d'Azur, France
-- **Posted on:** 2026-11-02
-- [Apply here](https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-devops-confirm%C3%A9-h-f-at-viaxoft-4485754469?position=11&pageNum=0&refId=zAhMaHOk2LofhJzDfaJ3EA%3D%3D&trackingId=J9aAQ%2FxmFDzi2QH5RZb8HA%3D%3D)
-
-### Diggers
-- **Position:** Ingénieur DevOps H/F
-- **Location:** Lille, Hauts-de-France, France
-- **Posted on:** 2026-11-02
-- [Apply here](https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-devops-h-f-at-diggers-4484328481?position=14&pageNum=0&refId=zAhMaHOk2LofhJzDfaJ3EA%3D%3D&trackingId=IVU6GH6tHE6W39ERglhzgA%3D%3D)
-
-### Diggers
-- **Position:** Ingénieur DevOps H/F
-- **Location:** Paris, Île-de-France, France
-- **Posted on:** 2026-11-02
-- [Apply here](https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-devops-h-f-at-diggers-4484331314?position=23&pageNum=0&refId=zAhMaHOk2LofhJzDfaJ3EA%3D%3D&trackingId=LqgaSFcKSafZU682%2FslHhg%3D%3D)
-
-### PwC Polska
-- **Position:** Azure Cloud Architect
-- **Location:** Warsaw, Mazowieckie, Poland
-- **Posted on:** 2026-11-02
-- [Apply here](https://pl.linkedin.com/jobs/view/azure-cloud-architect-at-pwc-polska-4382890283?position=13&pageNum=0&refId=P8L8TuQvCznSDIcUZNgOfQ%3D%3D&trackingId=uQTZnyfGg8%2BaoPB2wOg%2FpQ%3D%3D)
-
-### PwC Polska
-- **Position:** Oracle Cloud Architect
-- **Location:** Warsaw, Mazowieckie, Poland
-- **Posted on:** 2026-11-02
-- [Apply here](https://pl.linkedin.com/jobs/view/oracle-cloud-architect-at-pwc-polska-4450320728?position=31&pageNum=0&refId=P8L8TuQvCznSDIcUZNgOfQ%3D%3D&trackingId=ISfGSD0OSqDdYYFJ4b861A%3D%3D)
-
-### Expleo Group
-- **Position:** Citrix Cloud System Engineer
-- **Location:** Bucharest, Bucharest, Romania
-- **Posted on:** 2026-11-02
-- [Apply here](https://ro.linkedin.com/jobs/view/citrix-cloud-system-engineer-at-expleo-group-4485470698?position=58&pageNum=0&refId=Qrre15AnucE5oc4WZFyAfw%3D%3D&trackingId=hCP0wV2xQRUPzt%2B87YvP7A%3D%3D)
-
-### University of Zurich
-- **Position:** Cloud Engineer (w/m/x)
-- **Location:** Zurich, Zurich, Switzerland
-- **Posted on:** 2026-11-02
-- [Apply here](https://ch.linkedin.com/jobs/view/cloud-engineer-w-m-x-at-university-of-zurich-4485453373?position=11&pageNum=0&refId=%2Besw%2BiRFVdxF7iMmyzNq7A%3D%3D&trackingId=gAGgdAMkK2DivLFilUuiKg%3D%3D)
-
-### Taurus SA
-- **Position:** Platform Engineer / Devops Engineer  [Geneva / Zurich / Lausanne]
-- **Location:** Geneva, Geneva, Switzerland
-- **Posted on:** 2026-11-02
-- [Apply here](https://ch.linkedin.com/jobs/view/platform-engineer-devops-engineer-geneva-zurich-lausanne-at-taurus-sa-4484338033?position=19&pageNum=0&refId=ZEaNXhVrxa84GllH1CM6mw%3D%3D&trackingId=sDn0FMFzDqMmHx8AZN4yBQ%3D%3D)
-
-### Blackpoints AG
-- **Position:** DevOps Engineer
-- **Location:** Ticino, Switzerland
-- **Posted on:** 2026-11-02
-- [Apply here](https://ch.linkedin.com/jobs/view/devops-engineer-at-blackpoints-ag-4486127914?position=26&pageNum=0&refId=ZEaNXhVrxa84GllH1CM6mw%3D%3D&trackingId=vWlqJqXn13yBH2T0YhCXUw%3D%3D)
-
-### MIC Customs Solutions
-- **Position:** Cloud Platform Engineer (m/f/x)
-- **Location:** Vienna, Austria
-- **Posted on:** 2026-11-02
-- [Apply here](https://at.linkedin.com/jobs/view/cloud-platform-engineer-m-f-x-at-mic-customs-solutions-4484364605?position=26&pageNum=0&refId=0Ibcy8mE%2BGoUq2xXUtgyKw%3D%3D&trackingId=iu9jXvXow1%2FMK1O2%2FOzXAg%3D%3D)
-
-### Capgemini
-- **Position:** Ingénieur DevOps/Ingénieure DevOps
-- **Location:** Valbonne, Provence-Alpes-Côte d'Azur, France
-- **Posted on:** 2026-11-02
-- [Apply here](https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-devops-ing%C3%A9nieure-devops-at-capgemini-4450234429?position=18&pageNum=0&refId=uQAS6QnE71C72rlU1nVC2A%3D%3D&trackingId=c4nDCCaAbsJwnLiFs%2Ba4eQ%3D%3D)
-
-### Zimmer Biomet
-- **Position:** Cloud Engineer
-- **Location:** Helsinki, Uusimaa, Finland
-- **Posted on:** 2026-11-02
-- [Apply here](https://fi.linkedin.com/jobs/view/cloud-engineer-at-zimmer-biomet-4485474487?position=35&pageNum=0&refId=RNkQ%2Bg2Tb%2FXkmbqDQ7K%2FkA%3D%3D&trackingId=Y4K9NeA6v5J9as8UUw6pew%3D%3D)
-
-### HiQ Finland
-- **Position:** Azure DevOps Engineer
-- **Location:** Helsinki Metropolitan Area
-- **Posted on:** 2026-11-02
-- [Apply here](https://fi.linkedin.com/jobs/view/azure-devops-engineer-at-hiq-finland-4484350871?position=59&pageNum=0&refId=RNkQ%2Bg2Tb%2FXkmbqDQ7K%2FkA%3D%3D&trackingId=e82Q3gkICncFHpBdW3kscQ%3D%3D)
-
-### Knowit
-- **Position:** Cloud Engineer
-- **Location:** Stockholm, Stockholm County, Sweden
-- **Posted on:** 2026-11-02
-- [Apply here](https://se.linkedin.com/jobs/view/cloud-engineer-at-knowit-4486143906?position=25&pageNum=0&refId=pBWfgFK%2F5WNJOyZDXicsFA%3D%3D&trackingId=PQGISkDnoxUrDgu6NM2b9A%3D%3D)
-
-### Nordiska
-- **Position:** Platform Engineer
-- **Location:** Sundsvall Municipality, Västernorrland County, Sweden
-- **Posted on:** 2026-11-02
-- [Apply here](https://se.linkedin.com/jobs/view/platform-engineer-at-nordiska-4485751020?position=28&pageNum=0&refId=D8D%2F8MZgtNKFKlFONeCnTg%3D%3D&trackingId=SgJZNhzMicnj%2B3HpcFn6dQ%3D%3D)
-
-### Eccera IT Professionals Sverige
-- **Position:** Site Reliability Engineer
-- **Location:** Linköping, Östergötland County, Sweden
-- **Posted on:** 2026-11-02
-- [Apply here](https://se.linkedin.com/jobs/view/site-reliability-engineer-at-eccera-it-professionals-sverige-4485475008?position=32&pageNum=0&refId=kZ4Ivlhh8qx7YZR1dvpdKA%3D%3D&trackingId=FrO%2BpFGsFr7bsYCuzNkAgg%3D%3D)
-
-### Computas AS
-- **Position:** Platform Engineer
-- **Location:** Greater Oslo Region
-- **Posted on:** 2026-11-02
-- [Apply here](https://no.linkedin.com/jobs/view/platform-engineer-at-computas-as-4484333060?position=46&pageNum=0&refId=KpVypOOrQxmkJL8eWm3KtQ%3D%3D&trackingId=ICrj6rSyKmG4RXsUQrOe1g%3D%3D)
-
-### Egov Select
-- **Position:** Azure Cloud Architect (M/V/X)
-- **Location:** Brussels, Brussels Region, Belgium
-- **Posted on:** 2026-11-02
-- [Apply here](https://be.linkedin.com/jobs/view/azure-cloud-architect-m-v-x-at-egov-select-4373554226?position=36&pageNum=0&refId=hWtKDeBpiexE6ssz%2FbW4Zw%3D%3D&trackingId=0TXpSHgzIymEVPm4OkinbQ%3D%3D)
-
-### Openbaar Ministerie
-- **Position:** DevOps / CI/CD Engineer – Platformteam
-- **Location:** Utrecht, Utrecht, Netherlands
-- **Posted on:** 2026-11-02
-- [Apply here](https://nl.linkedin.com/jobs/view/devops-ci-cd-engineer-%E2%80%93-platformteam-at-openbaar-ministerie-4485474636?position=8&pageNum=0&refId=yeeUSOAz0ZmQs7hoq%2FwcDg%3D%3D&trackingId=eb1V47TuYjqzYtG%2BO%2FaD1w%3D%3D)
-
-### Hi Tech-IT
-- **Position:** DevOps Engineer
-- **Location:** Utrecht, Utrecht, Netherlands
-- **Posted on:** 2026-11-02
-- [Apply here](https://nl.linkedin.com/jobs/view/devops-engineer-at-hi-tech-it-4485476185?position=23&pageNum=0&refId=yeeUSOAz0ZmQs7hoq%2FwcDg%3D%3D&trackingId=sodZD2yGItg9UgpXEm%2F2rg%3D%3D)
-
-### ENTER BV
-- **Position:** DevOps / Platform Engineer
-- **Location:** Utrecht, Utrecht, Netherlands
-- **Posted on:** 2026-11-02
-- [Apply here](https://nl.linkedin.com/jobs/view/devops-platform-engineer-at-enter-bv-4486404759?position=23&pageNum=0&refId=ChGKgWdg%2BIMiT5ETet9nXw%3D%3D&trackingId=GsdNrSrauSwwxqGZtk0GoA%3D%3D)
-
-### Transcarent
-- **Position:** Software Engineer III
-- **Location:** Prague, Prague, Czechia
-- **Posted on:** 2026-11-02
-- [Apply here](https://cz.linkedin.com/jobs/view/software-engineer-iii-at-transcarent-4450358076?position=33&pageNum=0&refId=fTh9Vas4s%2BmQahjPTLPRZA%3D%3D&trackingId=0wjBvT08eMtdrNcVAi9uFw%3D%3D)
-
-### J&T BANKA
-- **Position:** Cloud Engineer
-- **Location:** Prague, Czechia
-- **Posted on:** 2026-11-02
-- [Apply here](https://cz.linkedin.com/jobs/view/cloud-engineer-at-j-t-banka-4485737526?position=59&pageNum=0&refId=fTh9Vas4s%2BmQahjPTLPRZA%3D%3D&trackingId=DP%2FrrdOoDamVETuefoPa1g%3D%3D)
-
-### PPF banka
-- **Position:** DevOps konzultant / administrátor platformy Kubernetes (Openshift)
-- **Location:** Prague Metropolitan Area
-- **Posted on:** 2026-11-02
-- [Apply here](https://cz.linkedin.com/jobs/view/devops-konzultant-administr%C3%A1tor-platformy-kubernetes-openshift-at-ppf-banka-4486182847?position=25&pageNum=0&refId=u4oCMYA2NcGhS%2FiU1GDEvw%3D%3D&trackingId=YKk3OaBOPeM2CbAS1IXfcg%3D%3D)
-
-### agap2IT France
-- **Position:** Ingénieur DevOps/Ingénieure DevOps
-- **Location:** Pessac, Nouvelle-Aquitaine, France
-- **Posted on:** 2026-11-02
-- [Apply here](https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-devops-ing%C3%A9nieure-devops-at-agap2it-france-4485731477?position=60&pageNum=0&refId=WF%2B5ZPcfpDYTMLXsJXdUqA%3D%3D&trackingId=GNhUsbaxlVRYif%2FKCWujiw%3D%3D)
-
-### Fyld
-- **Position:** Devops Engineer
-- **Location:** Lisboa, Lisbon, Portugal
-- **Posted on:** 2026-11-02
-- [Apply here](https://pt.linkedin.com/jobs/view/devops-engineer-at-fyld-4486143008?position=26&pageNum=0&refId=5O5YhSO53CawtDtMGb7lpQ%3D%3D&trackingId=KtkdyuqtjGdVQ2u8%2FhHuvA%3D%3D)
-
-### ilionx
-- **Position:** DevOps Engineer
-- **Location:** Maastricht, Limburg, Netherlands
-- **Posted on:** 2026-11-02
-- [Apply here](https://nl.linkedin.com/jobs/view/devops-engineer-at-ilionx-4485729150?position=60&pageNum=0&refId=NZi4qbwVcsAcUXbTy31o0Q%3D%3D&trackingId=uypE5pRhR4NKJNdMPkmlDw%3D%3D)
-
-### AXA Switzerland
-- **Position:** Analytical Cloud Platform and Software Engineer (all genders)
-- **Location:** Winterthur, Zurich, Switzerland
-- **Posted on:** 2026-11-02
-- [Apply here](https://ch.linkedin.com/jobs/view/analytical-cloud-platform-and-software-engineer-all-genders-at-axa-switzerland-4485201032?position=34&pageNum=0&refId=%2Fck%2FiOQoCTWncXkGqy%2Baew%3D%3D&trackingId=odOwDRLLngNqwSDkPblssg%3D%3D)
-
-### HAVI
-- **Position:** Cloud Architect
-- **Location:** Lisbon, Lisbon, Portugal
-- **Posted on:** 2026-11-01
-- [Apply here](https://pt.linkedin.com/jobs/view/cloud-architect-at-havi-4469135811?position=20&pageNum=0&refId=pAsdj1Or4AoSKN%2FAsx78eA%3D%3D&trackingId=LOdj%2FlvIu2G8kI7daUbkiA%3D%3D)
-
-### Prima
-- **Position:** DevOps Engineer
-- **Location:** Madrid, Community of Madrid, Spain
-- **Posted on:** 2026-11-01
-- [Apply here](https://es.linkedin.com/jobs/view/devops-engineer-at-prima-4360743442?position=50&pageNum=0&refId=mC0ApDFskaEB096QmjQxqA%3D%3D&trackingId=3UhAxpLkjPFmk1IXT3AhMg%3D%3D)
-
-### leboncoin
-- **Position:** Cloud Infrastructure Engineer for Storage (Elastic Search / AWS) (F/N/H)
-- **Location:** Paris, Île-de-France, France
-- **Posted on:** 2026-11-01
-- [Apply here](https://fr.linkedin.com/jobs/view/cloud-infrastructure-engineer-for-storage-elastic-search-aws-f-n-h-at-leboncoin-4421865664?position=8&pageNum=0&refId=dPxQmVBec1y8j2UTEIeEWQ%3D%3D&trackingId=h9%2B7ZKSgGeVfjXZE%2F6dkcQ%3D%3D)
-
-### OffSec
-- **Position:** DevOps Engineer (EMEA Region)
-- **Location:** Greater Paris Metropolitan Region
-- **Posted on:** 2026-11-01
-- [Apply here](https://fr.linkedin.com/jobs/view/devops-engineer-emea-region-at-offsec-4460365051?position=51&pageNum=0&refId=QGiBPrRR3axAT3%2BW%2FK3B8g%3D%3D&trackingId=lwYPk6RmswPczcPybYwBjQ%3D%3D)
-
-### Sogeti
-- **Position:** Software Architect
-- **Location:** Luxembourg, Luxembourg
-- **Posted on:** 2026-11-01
-- [Apply here](https://lu.linkedin.com/jobs/view/software-architect-at-sogeti-4433343861?position=46&pageNum=0&refId=aiVZ6uZcjoDbbfLaOY8VBw%3D%3D&trackingId=bPFbDz%2FWY8jaUoWuI5HPGw%3D%3D)
-
-### Enovos Luxembourg
-- **Position:** CloudOps / DevOps Specialist - Platform and AWS (m/f/n)
-- **Location:** Luxembourg, Luxembourg, Luxembourg
-- **Posted on:** 2026-11-01
-- [Apply here](https://lu.linkedin.com/jobs/view/cloudops-devops-specialist-platform-and-aws-m-f-n-at-enovos-luxembourg-4485191076?position=4&pageNum=0&refId=bZOzZRfsU3DNl2mHJPhzFQ%3D%3D&trackingId=YVUMthgZvwAE7eCw2Rt0pQ%3D%3D)
-
-### Nordea
-- **Position:** GCP Cloud Engineer, Data Mesh and AI Platforms team
-- **Location:** Helsinki, Uusimaa, Finland
-- **Posted on:** 2026-11-01
-- [Apply here](https://fi.linkedin.com/jobs/view/gcp-cloud-engineer-data-mesh-and-ai-platforms-team-at-nordea-4460342558?position=19&pageNum=0&refId=RNkQ%2Bg2Tb%2FXkmbqDQ7K%2FkA%3D%3D&trackingId=WWtgdhkFbcJlMrxW342xdw%3D%3D)
-
-### Lovable
-- **Position:** Software Engineer, Platform (Runtime)
-- **Location:** Stockholm, Stockholm County, Sweden
-- **Posted on:** 2026-11-01
-- [Apply here](https://se.linkedin.com/jobs/view/software-engineer-platform-runtime-at-lovable-4414137753?position=14&pageNum=0&refId=kZ4Ivlhh8qx7YZR1dvpdKA%3D%3D&trackingId=U9Ww5ovTERyY5LMmeK3G6Q%3D%3D)
-
-### Dustin
-- **Position:** Software Engineer DevOps
-- **Location:** Leiden, South Holland, Netherlands
-- **Posted on:** 2026-11-01
-- [Apply here](https://nl.linkedin.com/jobs/view/software-engineer-devops-at-dustin-4433369473?position=43&pageNum=0&refId=yeeUSOAz0ZmQs7hoq%2FwcDg%3D%3D&trackingId=3b9bmS42VMy5NdyrW9hDBw%3D%3D)
-
-### Worldline
-- **Position:** Site Reliability Engineer - Specialist
-- **Location:** Bucharest, Bucharest, Romania
-- **Posted on:** 2026-11-01
-- [Apply here](https://ro.linkedin.com/jobs/view/site-reliability-engineer-specialist-at-worldline-4440967394?position=21&pageNum=0&refId=Yse12FbeXr13ohzMrPoiCg%3D%3D&trackingId=LSw%2FFvlfXBeG7doO%2BGVybw%3D%3D)
-
-### CONVOTIS Iberia
-- **Position:** Site Reliability Engineer (Terraform, AWS, Kubernetes, seguridad)
-- **Location:** Málaga, Andalusia, Spain
-- **Posted on:** 2026-11-01
-- [Apply here](https://es.linkedin.com/jobs/view/site-reliability-engineer-terraform-aws-kubernetes-seguridad-at-convotis-iberia-4485747857?position=59&pageNum=0&refId=6LudGsDCRI%2FV%2BzHqI1J2pA%3D%3D&trackingId=E5Fu6rziWw7hIsP24iREVA%3D%3D)
 
